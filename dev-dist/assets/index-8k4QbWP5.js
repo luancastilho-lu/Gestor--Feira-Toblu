@@ -19078,6 +19078,24 @@ var ChevronUp = createLucideIcon("chevron-up", [["path", {
 	d: "m18 15-6-6-6 6",
 	key: "153udz"
 }]]);
+var CircleCheck = createLucideIcon("circle-check", [["circle", {
+	cx: "12",
+	cy: "12",
+	r: "10",
+	key: "1mglay"
+}], ["path", {
+	d: "m9 12 2 2 4-4",
+	key: "dzmm74"
+}]]);
+var Clock = createLucideIcon("clock", [["circle", {
+	cx: "12",
+	cy: "12",
+	r: "10",
+	key: "1mglay"
+}], ["path", {
+	d: "M12 6v6l4 2",
+	key: "mmk7yg"
+}]]);
 var Eye = createLucideIcon("eye", [["path", {
 	d: "M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0",
 	key: "1nclc0"
@@ -19181,6 +19199,10 @@ var LayoutDashboard = createLucideIcon("layout-dashboard", [
 		key: "ldoo1y"
 	}]
 ]);
+var LoaderCircle = createLucideIcon("loader-circle", [["path", {
+	d: "M21 12a9 9 0 1 1-6.219-8.56",
+	key: "13zald"
+}]]);
 var Mail = createLucideIcon("mail", [["path", {
 	d: "m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7",
 	key: "132q7q"
@@ -19250,6 +19272,13 @@ var Shield = createLucideIcon("shield", [["path", {
 	d: "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",
 	key: "oel41y"
 }]]);
+var SquareCheckBig = createLucideIcon("square-check-big", [["path", {
+	d: "M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344",
+	key: "2acyp4"
+}], ["path", {
+	d: "m9 11 3 3L22 4",
+	key: "1pflzl"
+}]]);
 var SquarePen = createLucideIcon("square-pen", [["path", {
 	d: "M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
 	key: "1m0v6g"
@@ -19257,6 +19286,20 @@ var SquarePen = createLucideIcon("square-pen", [["path", {
 	d: "M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z",
 	key: "ohrbg2"
 }]]);
+var Store = createLucideIcon("store", [
+	["path", {
+		d: "M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5",
+		key: "slp6dd"
+	}],
+	["path", {
+		d: "M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244",
+		key: "o0xfot"
+	}],
+	["path", {
+		d: "M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05",
+		key: "wn3emo"
+	}]
+]);
 var Trash2 = createLucideIcon("trash-2", [
 	["path", {
 		d: "M10 11v6",
@@ -19279,6 +19322,15 @@ var Trash2 = createLucideIcon("trash-2", [
 		key: "e791ji"
 	}]
 ]);
+var User = createLucideIcon("user", [["path", {
+	d: "M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2",
+	key: "975kel"
+}], ["circle", {
+	cx: "12",
+	cy: "7",
+	r: "4",
+	key: "17ys0d"
+}]]);
 var Users$1 = createLucideIcon("users", [
 	["path", {
 		d: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2",
@@ -27990,27 +28042,41 @@ var useInscriptionStore = createStore({ items: [
 		id: "1",
 		editionId: "1",
 		brandId: "1",
+		contactId: "1",
 		status: "Aprovado",
 		category: "Vestuário",
 		size: "2x2m",
+		roleInBrand: "Fundadora",
+		preferredChannel: "whatsapp",
+		hasParticipatedBefore: true,
+		interestedInBooth: true,
+		lgpdConsent: true,
+		lgpdConsentDate: "2024-01-01T10:00:00Z",
+		termsAccepted: true,
+		termsAcceptedDate: "2024-01-01T10:00:00Z",
+		createdAt: "2024-01-01T10:00:00Z",
 		deletedAt: null
 	},
 	{
 		id: "2",
 		editionId: "1",
 		brandId: "2",
+		contactId: "2",
 		status: "Em Análise",
 		category: "Acessórios",
 		size: "1x1m",
+		createdAt: "2024-01-02T10:00:00Z",
 		deletedAt: null
 	},
 	{
 		id: "3",
 		editionId: "2",
 		brandId: "1",
+		contactId: "1",
 		status: "Inscrito",
 		category: "Vestuário",
 		size: "3x3m",
+		createdAt: "2024-01-03T10:00:00Z",
 		deletedAt: null
 	}
 ] });
@@ -28019,8 +28085,15 @@ var useInscriptionStore = createStore({ items: [
 var useBrandStore = createStore({ items: [{
 	id: "1",
 	name: "EcoFashion Brasil",
+	legalName: "EcoFashion Confecções LTDA",
 	cnpj: "12.345.678/0001-90",
 	instagram: "@ecofashionbr",
+	website: "www.ecofashion.com.br",
+	description: "Moda sustentável e ecológica",
+	mainSegment: "upcycling",
+	secondarySegment: "acessorios",
+	city: "São Paulo",
+	state: "SP",
 	status: "Ativo",
 	deletedAt: null
 }, {
@@ -28028,6 +28101,10 @@ var useBrandStore = createStore({ items: [{
 	name: "Sustenta Style",
 	cnpj: "98.765.432/0001-10",
 	instagram: "@sustentastyle",
+	description: "Brechó premium de luxo",
+	mainSegment: "brecho",
+	city: "Rio de Janeiro",
+	state: "RJ",
 	status: "Ativo",
 	deletedAt: null
 }] });
@@ -29606,6 +29683,18 @@ function Contacts() {
 	});
 }
 //#endregion
+//#region src/components/ui/textarea.tsx
+var Textarea = import_react.forwardRef(({ className, ...props }, ref) => {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("textarea", {
+		"data-uid": "src/components/ui/textarea.tsx:9:7",
+		"data-prohibitions": "[editContent]",
+		className: cn$1("flex min-h-[80px] w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm", className),
+		ref,
+		...props
+	});
+});
+Textarea.displayName = "Textarea";
+//#endregion
 //#region src/components/forms/BrandDialog.tsx
 function BrandDialog({ children, brand }) {
 	const [open, setOpen] = (0, import_react.useState)(false);
@@ -29636,42 +29725,43 @@ function BrandDialog({ children, brand }) {
 		setOpen(false);
 	};
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Dialog, {
-		"data-uid": "src/components/forms/BrandDialog.tsx:41:5",
+		"data-uid": "src/components/forms/BrandDialog.tsx:42:5",
 		"data-prohibitions": "[editContent]",
 		open,
 		onOpenChange: setOpen,
 		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(DialogTrigger, {
-			"data-uid": "src/components/forms/BrandDialog.tsx:42:7",
+			"data-uid": "src/components/forms/BrandDialog.tsx:43:7",
 			"data-prohibitions": "[editContent]",
 			asChild: true,
 			children
 		}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(DialogContent, {
-			"data-uid": "src/components/forms/BrandDialog.tsx:43:7",
+			"data-uid": "src/components/forms/BrandDialog.tsx:44:7",
 			"data-prohibitions": "[editContent]",
+			className: "max-w-2xl",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(DialogHeader, {
-				"data-uid": "src/components/forms/BrandDialog.tsx:44:9",
+				"data-uid": "src/components/forms/BrandDialog.tsx:45:9",
 				"data-prohibitions": "[editContent]",
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(DialogTitle, {
-					"data-uid": "src/components/forms/BrandDialog.tsx:45:11",
+					"data-uid": "src/components/forms/BrandDialog.tsx:46:11",
 					"data-prohibitions": "[editContent]",
 					children: brand ? "Editar Marca" : "Nova Marca"
 				})
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
-				"data-uid": "src/components/forms/BrandDialog.tsx:47:9",
+				"data-uid": "src/components/forms/BrandDialog.tsx:48:9",
 				"data-prohibitions": "[]",
 				onSubmit,
-				className: "grid gap-4 mt-2",
+				className: "grid grid-cols-1 md:grid-cols-2 gap-4 mt-2",
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						"data-uid": "src/components/forms/BrandDialog.tsx:48:11",
+						"data-uid": "src/components/forms/BrandDialog.tsx:49:11",
 						"data-prohibitions": "[]",
 						className: "grid gap-2",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
-							"data-uid": "src/components/forms/BrandDialog.tsx:49:13",
+							"data-uid": "src/components/forms/BrandDialog.tsx:50:13",
 							"data-prohibitions": "[]",
 							children: "Nome Fantasia *"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
-							"data-uid": "src/components/forms/BrandDialog.tsx:50:13",
+							"data-uid": "src/components/forms/BrandDialog.tsx:51:13",
 							"data-prohibitions": "[editContent]",
 							name: "name",
 							required: true,
@@ -29679,15 +29769,30 @@ function BrandDialog({ children, brand }) {
 						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						"data-uid": "src/components/forms/BrandDialog.tsx:52:11",
+						"data-uid": "src/components/forms/BrandDialog.tsx:53:11",
 						"data-prohibitions": "[]",
 						className: "grid gap-2",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
-							"data-uid": "src/components/forms/BrandDialog.tsx:53:13",
+							"data-uid": "src/components/forms/BrandDialog.tsx:54:13",
+							"data-prohibitions": "[]",
+							children: "Razão Social"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+							"data-uid": "src/components/forms/BrandDialog.tsx:55:13",
+							"data-prohibitions": "[editContent]",
+							name: "legalName",
+							defaultValue: brand?.legalName
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						"data-uid": "src/components/forms/BrandDialog.tsx:57:11",
+						"data-prohibitions": "[]",
+						className: "grid gap-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+							"data-uid": "src/components/forms/BrandDialog.tsx:58:13",
 							"data-prohibitions": "[]",
 							children: "CNPJ"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
-							"data-uid": "src/components/forms/BrandDialog.tsx:54:13",
+							"data-uid": "src/components/forms/BrandDialog.tsx:59:13",
 							"data-prohibitions": "[editContent]",
 							name: "cnpj",
 							defaultValue: brand?.cnpj,
@@ -29695,50 +29800,105 @@ function BrandDialog({ children, brand }) {
 						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						"data-uid": "src/components/forms/BrandDialog.tsx:56:11",
+						"data-uid": "src/components/forms/BrandDialog.tsx:61:11",
 						"data-prohibitions": "[]",
 						className: "grid gap-2",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
-							"data-uid": "src/components/forms/BrandDialog.tsx:57:13",
+							"data-uid": "src/components/forms/BrandDialog.tsx:62:13",
 							"data-prohibitions": "[]",
-							children: "Instagram"
+							children: "Instagram *"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
-							"data-uid": "src/components/forms/BrandDialog.tsx:58:13",
+							"data-uid": "src/components/forms/BrandDialog.tsx:63:13",
 							"data-prohibitions": "[editContent]",
 							name: "instagram",
+							required: true,
 							defaultValue: brand?.instagram,
 							placeholder: "@marca"
 						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						"data-uid": "src/components/forms/BrandDialog.tsx:60:11",
+						"data-uid": "src/components/forms/BrandDialog.tsx:65:11",
 						"data-prohibitions": "[]",
 						className: "grid gap-2",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
-							"data-uid": "src/components/forms/BrandDialog.tsx:61:13",
+							"data-uid": "src/components/forms/BrandDialog.tsx:66:13",
+							"data-prohibitions": "[]",
+							children: "Segmento Principal"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+							"data-uid": "src/components/forms/BrandDialog.tsx:67:13",
+							"data-prohibitions": "[]",
+							name: "mainSegment",
+							defaultValue: brand?.mainSegment || "",
+							className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm focus-visible:ring-2 focus-visible:ring-ring",
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+									"data-uid": "src/components/forms/BrandDialog.tsx:72:15",
+									"data-prohibitions": "[]",
+									value: "",
+									children: "Selecione..."
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+									"data-uid": "src/components/forms/BrandDialog.tsx:73:15",
+									"data-prohibitions": "[]",
+									value: "brecho",
+									children: "Brechó"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+									"data-uid": "src/components/forms/BrandDialog.tsx:74:15",
+									"data-prohibitions": "[]",
+									value: "artesanato",
+									children: "Artesanato"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+									"data-uid": "src/components/forms/BrandDialog.tsx:75:15",
+									"data-prohibitions": "[]",
+									value: "bem_estar",
+									children: "Bem-estar"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+									"data-uid": "src/components/forms/BrandDialog.tsx:76:15",
+									"data-prohibitions": "[]",
+									value: "upcycling",
+									children: "Upcycling"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+									"data-uid": "src/components/forms/BrandDialog.tsx:77:15",
+									"data-prohibitions": "[]",
+									value: "acessorios",
+									children: "Acessórios"
+								})
+							]
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						"data-uid": "src/components/forms/BrandDialog.tsx:80:11",
+						"data-prohibitions": "[]",
+						className: "grid gap-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+							"data-uid": "src/components/forms/BrandDialog.tsx:81:13",
 							"data-prohibitions": "[]",
 							children: "Status"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
-							"data-uid": "src/components/forms/BrandDialog.tsx:62:13",
+							"data-uid": "src/components/forms/BrandDialog.tsx:82:13",
 							"data-prohibitions": "[]",
 							name: "status",
 							defaultValue: brand?.status || "Ativo",
 							className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm focus-visible:ring-2 focus-visible:ring-ring",
 							children: [
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/BrandDialog.tsx:67:15",
+									"data-uid": "src/components/forms/BrandDialog.tsx:87:15",
 									"data-prohibitions": "[]",
 									value: "Ativo",
 									children: "Ativo"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/BrandDialog.tsx:68:15",
+									"data-uid": "src/components/forms/BrandDialog.tsx:88:15",
 									"data-prohibitions": "[]",
 									value: "Inativo",
 									children: "Inativo"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/BrandDialog.tsx:69:15",
+									"data-uid": "src/components/forms/BrandDialog.tsx:89:15",
 									"data-prohibitions": "[]",
 									value: "Em Curadoria",
 									children: "Em Curadoria"
@@ -29746,11 +29906,58 @@ function BrandDialog({ children, brand }) {
 							]
 						})]
 					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						"data-uid": "src/components/forms/BrandDialog.tsx:92:11",
+						"data-prohibitions": "[]",
+						className: "grid gap-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+							"data-uid": "src/components/forms/BrandDialog.tsx:93:13",
+							"data-prohibitions": "[]",
+							children: "Cidade"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+							"data-uid": "src/components/forms/BrandDialog.tsx:94:13",
+							"data-prohibitions": "[editContent]",
+							name: "city",
+							defaultValue: brand?.city
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						"data-uid": "src/components/forms/BrandDialog.tsx:96:11",
+						"data-prohibitions": "[]",
+						className: "grid gap-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+							"data-uid": "src/components/forms/BrandDialog.tsx:97:13",
+							"data-prohibitions": "[]",
+							children: "Estado (UF)"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+							"data-uid": "src/components/forms/BrandDialog.tsx:98:13",
+							"data-prohibitions": "[editContent]",
+							name: "state",
+							defaultValue: brand?.state,
+							maxLength: 2
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						"data-uid": "src/components/forms/BrandDialog.tsx:100:11",
+						"data-prohibitions": "[]",
+						className: "grid gap-2 md:col-span-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+							"data-uid": "src/components/forms/BrandDialog.tsx:101:13",
+							"data-prohibitions": "[]",
+							children: "Descrição"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Textarea, {
+							"data-uid": "src/components/forms/BrandDialog.tsx:102:13",
+							"data-prohibitions": "[editContent]",
+							name: "description",
+							defaultValue: brand?.description,
+							rows: 2
+						})]
+					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-						"data-uid": "src/components/forms/BrandDialog.tsx:72:11",
+						"data-uid": "src/components/forms/BrandDialog.tsx:104:11",
 						"data-prohibitions": "[]",
 						type: "submit",
-						className: "mt-2",
+						className: "md:col-span-2 mt-2",
 						children: "Salvar Marca"
 					})
 				]
@@ -30318,52 +30525,54 @@ function BrandDetail() {
 		children: "Marca não encontrada."
 	});
 	const linkedContactsIds = contactsStore.links.filter((l) => l.brandId === id).map((l) => l.contactId);
-	const linkedContacts = contactsStore.items.filter((c) => linkedContactsIds.includes(c.id) && !c.deletedAt);
+	const directInscContactIds = inscriptions.map((i) => i.contactId).filter(Boolean);
+	const allLinkedIds = Array.from(new Set([...linkedContactsIds, ...directInscContactIds]));
+	const linkedContacts = contactsStore.items.filter((c) => allLinkedIds.includes(c.id) && !c.deletedAt);
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		"data-uid": "src/pages/BrandDetail.tsx:32:5",
+		"data-uid": "src/pages/BrandDetail.tsx:37:5",
 		"data-prohibitions": "[editContent]",
 		className: "space-y-6 animate-fade-in-up",
 		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			"data-uid": "src/pages/BrandDetail.tsx:33:7",
+			"data-uid": "src/pages/BrandDetail.tsx:38:7",
 			"data-prohibitions": "[editContent]",
 			className: "flex items-center gap-4",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-					"data-uid": "src/pages/BrandDetail.tsx:34:9",
+					"data-uid": "src/pages/BrandDetail.tsx:39:9",
 					"data-prohibitions": "[]",
 					variant: "outline",
 					size: "icon",
 					asChild: true,
 					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {
-						"data-uid": "src/pages/BrandDetail.tsx:35:11",
+						"data-uid": "src/pages/BrandDetail.tsx:40:11",
 						"data-prohibitions": "[]",
 						to: "/marcas",
 						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowLeft, {
-							"data-uid": "src/pages/BrandDetail.tsx:36:13",
+							"data-uid": "src/pages/BrandDetail.tsx:41:13",
 							"data-prohibitions": "[editContent]",
 							className: "h-4 w-4"
 						})
 					})
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					"data-uid": "src/pages/BrandDetail.tsx:39:9",
+					"data-uid": "src/pages/BrandDetail.tsx:44:9",
 					"data-prohibitions": "[editContent]",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h1", {
-						"data-uid": "src/pages/BrandDetail.tsx:40:11",
+						"data-uid": "src/pages/BrandDetail.tsx:45:11",
 						"data-prohibitions": "[editContent]",
 						className: "text-2xl font-bold text-slate-800 flex items-center gap-3",
 						children: [
 							brand.name,
 							" ",
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(StatusBadge, {
-								"data-uid": "src/pages/BrandDetail.tsx:41:26",
+								"data-uid": "src/pages/BrandDetail.tsx:46:26",
 								"data-prohibitions": "[editContent]",
 								status: brand.status,
 								className: "text-xs"
 							})
 						]
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-						"data-uid": "src/pages/BrandDetail.tsx:43:11",
+						"data-uid": "src/pages/BrandDetail.tsx:48:11",
 						"data-prohibitions": "[editContent]",
 						className: "text-sm text-slate-500 font-mono mt-0.5",
 						children: [
@@ -30375,20 +30584,20 @@ function BrandDetail() {
 					})]
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-					"data-uid": "src/pages/BrandDetail.tsx:47:9",
+					"data-uid": "src/pages/BrandDetail.tsx:52:9",
 					"data-prohibitions": "[]",
 					className: "ml-auto",
 					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(BrandDialog, {
-						"data-uid": "src/pages/BrandDetail.tsx:48:11",
+						"data-uid": "src/pages/BrandDetail.tsx:53:11",
 						"data-prohibitions": "[]",
 						brand,
 						children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
-							"data-uid": "src/pages/BrandDetail.tsx:49:13",
+							"data-uid": "src/pages/BrandDetail.tsx:54:13",
 							"data-prohibitions": "[]",
 							variant: "secondary",
 							className: "gap-2",
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SquarePen, {
-								"data-uid": "src/pages/BrandDetail.tsx:50:15",
+								"data-uid": "src/pages/BrandDetail.tsx:55:15",
 								"data-prohibitions": "[editContent]",
 								className: "h-4 w-4"
 							}), " Editar Detalhes"]
@@ -30396,173 +30605,283 @@ function BrandDetail() {
 					})
 				})
 			]
-		}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Tabs, {
-			"data-uid": "src/pages/BrandDetail.tsx:56:7",
+		}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			"data-uid": "src/pages/BrandDetail.tsx:61:7",
 			"data-prohibitions": "[editContent]",
-			defaultValue: "contacts",
-			className: "w-full",
-			children: [
-				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsList, {
-					"data-uid": "src/pages/BrandDetail.tsx:57:9",
+			className: "grid grid-cols-1 lg:grid-cols-3 gap-6",
+			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				"data-uid": "src/pages/BrandDetail.tsx:62:9",
+				"data-prohibitions": "[editContent]",
+				className: "lg:col-span-1",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
+					"data-uid": "src/pages/BrandDetail.tsx:63:11",
 					"data-prohibitions": "[editContent]",
-					className: "grid w-full max-w-md grid-cols-2",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsTrigger, {
-						"data-uid": "src/pages/BrandDetail.tsx:58:11",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, {
+						"data-uid": "src/pages/BrandDetail.tsx:64:13",
+						"data-prohibitions": "[]",
+						className: "pb-3",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardTitle, {
+							"data-uid": "src/pages/BrandDetail.tsx:65:15",
+							"data-prohibitions": "[]",
+							className: "text-base flex items-center gap-2",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Store, {
+								"data-uid": "src/pages/BrandDetail.tsx:66:17",
+								"data-prohibitions": "[editContent]",
+								className: "h-4 w-4 text-primary"
+							}), " Informações Gerais"]
+						})
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
+						"data-uid": "src/pages/BrandDetail.tsx:69:13",
 						"data-prohibitions": "[editContent]",
-						value: "contacts",
+						className: "space-y-4 text-sm",
 						children: [
-							"Contatos (",
-							linkedContacts.length,
-							")"
-						]
-					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsTrigger, {
-						"data-uid": "src/pages/BrandDetail.tsx:59:11",
-						"data-prohibitions": "[editContent]",
-						value: "history",
-						children: [
-							"Histórico de Feiras (",
-							inscriptions.length,
-							")"
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								"data-uid": "src/pages/BrandDetail.tsx:70:15",
+								"data-prohibitions": "[editContent]",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									"data-uid": "src/pages/BrandDetail.tsx:71:17",
+									"data-prohibitions": "[]",
+									className: "text-slate-500 block",
+									children: "Razão Social"
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									"data-uid": "src/pages/BrandDetail.tsx:72:17",
+									"data-prohibitions": "[editContent]",
+									className: "font-medium text-slate-900",
+									children: brand.legalName || "-"
+								})]
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								"data-uid": "src/pages/BrandDetail.tsx:74:15",
+								"data-prohibitions": "[editContent]",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									"data-uid": "src/pages/BrandDetail.tsx:75:17",
+									"data-prohibitions": "[]",
+									className: "text-slate-500 block",
+									children: "Segmento Principal"
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									"data-uid": "src/pages/BrandDetail.tsx:76:17",
+									"data-prohibitions": "[editContent]",
+									className: "font-medium text-slate-900 capitalize",
+									children: brand.mainSegment?.replace("_", " ") || "-"
+								})]
+							}),
+							(brand.city || brand.state) && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								"data-uid": "src/pages/BrandDetail.tsx:81:17",
+								"data-prohibitions": "[editContent]",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									"data-uid": "src/pages/BrandDetail.tsx:82:19",
+									"data-prohibitions": "[]",
+									className: "text-slate-500 block",
+									children: "Localização"
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+									"data-uid": "src/pages/BrandDetail.tsx:83:19",
+									"data-prohibitions": "[editContent]",
+									className: "font-medium text-slate-900 flex items-center gap-1",
+									children: [
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MapPin, {
+											"data-uid": "src/pages/BrandDetail.tsx:84:21",
+											"data-prohibitions": "[editContent]",
+											className: "h-3 w-3"
+										}),
+										" ",
+										brand.city,
+										"/",
+										brand.state
+									]
+								})]
+							}),
+							brand.description && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								"data-uid": "src/pages/BrandDetail.tsx:89:17",
+								"data-prohibitions": "[editContent]",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									"data-uid": "src/pages/BrandDetail.tsx:90:19",
+									"data-prohibitions": "[]",
+									className: "text-slate-500 block",
+									children: "Descrição"
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+									"data-uid": "src/pages/BrandDetail.tsx:91:19",
+									"data-prohibitions": "[editContent]",
+									className: "text-slate-700 mt-1 leading-relaxed",
+									children: brand.description
+								})]
+							})
 						]
 					})]
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsContent, {
-					"data-uid": "src/pages/BrandDetail.tsx:61:9",
-					"data-prohibitions": "[editContent]",
-					value: "contacts",
-					className: "mt-6",
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						"data-uid": "src/pages/BrandDetail.tsx:62:11",
-						"data-prohibitions": "[editContent]",
-						className: "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4",
-						children: [linkedContacts.map((c) => {
-							const isMain = contactsStore.links.find((l) => l.contactId === c.id && l.brandId === id)?.isMain;
-							return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
-								"data-uid": "src/pages/BrandDetail.tsx:68:17",
-								"data-prohibitions": "[editContent]",
-								className: isMain ? "border-primary shadow-sm relative" : "",
-								children: [
-									isMain && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										"data-uid": "src/pages/BrandDetail.tsx:70:21",
-										"data-prohibitions": "[]",
-										className: "absolute top-0 right-0 bg-primary text-primary-foreground text-[10px] uppercase font-bold px-2 py-1 rounded-bl-lg rounded-tr-lg",
-										children: "Principal"
-									}),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, {
-										"data-uid": "src/pages/BrandDetail.tsx:74:19",
-										"data-prohibitions": "[editContent]",
-										className: "pb-2",
-										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, {
-											"data-uid": "src/pages/BrandDetail.tsx:75:21",
-											"data-prohibitions": "[editContent]",
-											className: "text-base",
-											children: c.name
-										})
-									}),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
-										"data-uid": "src/pages/BrandDetail.tsx:77:19",
-										"data-prohibitions": "[editContent]",
-										className: "space-y-2 text-sm text-slate-600",
-										children: [c.email && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-											"data-uid": "src/pages/BrandDetail.tsx:79:23",
-											"data-prohibitions": "[editContent]",
-											className: "flex items-center gap-2",
-											children: [
-												/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mail, {
-													"data-uid": "src/pages/BrandDetail.tsx:80:25",
-													"data-prohibitions": "[editContent]",
-													className: "h-4 w-4 text-slate-400"
-												}),
-												" ",
-												c.email
-											]
-										}), c.whatsapp && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-											"data-uid": "src/pages/BrandDetail.tsx:84:23",
-											"data-prohibitions": "[editContent]",
-											className: "flex items-center gap-2",
-											children: [
-												/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Phone, {
-													"data-uid": "src/pages/BrandDetail.tsx:85:25",
-													"data-prohibitions": "[editContent]",
-													className: "h-4 w-4 text-slate-400"
-												}),
-												" ",
-												c.whatsapp
-											]
-										})]
-									})
-								]
-							}, c.id);
-						}), linkedContacts.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-							"data-uid": "src/pages/BrandDetail.tsx:93:15",
-							"data-prohibitions": "[]",
-							className: "col-span-full p-8 text-center text-slate-500 border border-dashed rounded-lg bg-white",
-							children: "Nenhum contato vinculado."
-						})]
-					})
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsContent, {
-					"data-uid": "src/pages/BrandDetail.tsx:99:9",
-					"data-prohibitions": "[editContent]",
-					value: "history",
-					className: "mt-6",
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						"data-uid": "src/pages/BrandDetail.tsx:100:11",
-						"data-prohibitions": "[editContent]",
-						className: "space-y-4",
-						children: [inscriptions.map((insc) => {
-							const ed = editions.find((e) => e.id === insc.editionId);
-							return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Card, {
-								"data-uid": "src/pages/BrandDetail.tsx:104:17",
-								"data-prohibitions": "[editContent]",
-								className: "hover:shadow-md transition",
-								children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
-									"data-uid": "src/pages/BrandDetail.tsx:105:19",
-									"data-prohibitions": "[editContent]",
-									className: "flex items-center justify-between p-4",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										"data-uid": "src/pages/BrandDetail.tsx:106:21",
-										"data-prohibitions": "[editContent]",
-										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h4", {
-											"data-uid": "src/pages/BrandDetail.tsx:107:23",
-											"data-prohibitions": "[editContent]",
-											className: "font-semibold text-slate-800 flex items-center gap-2",
-											children: [
-												/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Calendar, {
-													"data-uid": "src/pages/BrandDetail.tsx:108:25",
-													"data-prohibitions": "[editContent]",
-													className: "h-4 w-4 text-primary"
-												}),
-												" ",
-												ed?.name || "Edição Desconhecida"
-											]
-										}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-											"data-uid": "src/pages/BrandDetail.tsx:111:23",
-											"data-prohibitions": "[editContent]",
-											className: "text-sm text-slate-500 mt-1",
-											children: [
-												"Categoria: ",
-												insc.category,
-												" • Estande: ",
-												insc.size
-											]
-										})]
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(StatusBadge, {
-										"data-uid": "src/pages/BrandDetail.tsx:115:21",
-										"data-prohibitions": "[editContent]",
-										status: insc.status
-									})]
-								})
-							}, insc.id);
-						}), inscriptions.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-							"data-uid": "src/pages/BrandDetail.tsx:121:15",
-							"data-prohibitions": "[]",
-							className: "p-8 text-center text-slate-500 border border-dashed rounded-lg bg-white",
-							children: "Nenhuma participação registrada."
-						})]
-					})
 				})
-			]
+			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				"data-uid": "src/pages/BrandDetail.tsx:98:9",
+				"data-prohibitions": "[editContent]",
+				className: "lg:col-span-2",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Tabs, {
+					"data-uid": "src/pages/BrandDetail.tsx:99:11",
+					"data-prohibitions": "[editContent]",
+					defaultValue: "contacts",
+					className: "w-full",
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsList, {
+							"data-uid": "src/pages/BrandDetail.tsx:100:13",
+							"data-prohibitions": "[editContent]",
+							className: "grid w-full max-w-md grid-cols-2",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsTrigger, {
+								"data-uid": "src/pages/BrandDetail.tsx:101:15",
+								"data-prohibitions": "[editContent]",
+								value: "contacts",
+								children: [
+									"Contatos (",
+									linkedContacts.length,
+									")"
+								]
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsTrigger, {
+								"data-uid": "src/pages/BrandDetail.tsx:102:15",
+								"data-prohibitions": "[editContent]",
+								value: "history",
+								children: [
+									"Histórico de Feiras (",
+									inscriptions.length,
+									")"
+								]
+							})]
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsContent, {
+							"data-uid": "src/pages/BrandDetail.tsx:104:13",
+							"data-prohibitions": "[editContent]",
+							value: "contacts",
+							className: "mt-6",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								"data-uid": "src/pages/BrandDetail.tsx:105:15",
+								"data-prohibitions": "[editContent]",
+								className: "grid grid-cols-1 md:grid-cols-2 gap-4",
+								children: [linkedContacts.map((c) => {
+									const isMain = contactsStore.links.find((l) => l.contactId === c.id && l.brandId === id)?.isMain;
+									return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
+										"data-uid": "src/pages/BrandDetail.tsx:111:21",
+										"data-prohibitions": "[editContent]",
+										className: isMain ? "border-primary shadow-sm relative" : "",
+										children: [
+											isMain && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+												"data-uid": "src/pages/BrandDetail.tsx:113:25",
+												"data-prohibitions": "[]",
+												className: "absolute top-0 right-0 bg-primary text-primary-foreground text-[10px] uppercase font-bold px-2 py-1 rounded-bl-lg rounded-tr-lg",
+												children: "Principal"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, {
+												"data-uid": "src/pages/BrandDetail.tsx:117:23",
+												"data-prohibitions": "[editContent]",
+												className: "pb-2",
+												children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, {
+													"data-uid": "src/pages/BrandDetail.tsx:118:25",
+													"data-prohibitions": "[editContent]",
+													className: "text-base",
+													children: c.name
+												})
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
+												"data-uid": "src/pages/BrandDetail.tsx:120:23",
+												"data-prohibitions": "[editContent]",
+												className: "space-y-2 text-sm text-slate-600",
+												children: [c.email && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+													"data-uid": "src/pages/BrandDetail.tsx:122:27",
+													"data-prohibitions": "[editContent]",
+													className: "flex items-center gap-2",
+													children: [
+														/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mail, {
+															"data-uid": "src/pages/BrandDetail.tsx:123:29",
+															"data-prohibitions": "[editContent]",
+															className: "h-4 w-4 text-slate-400"
+														}),
+														" ",
+														c.email
+													]
+												}), c.whatsapp && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+													"data-uid": "src/pages/BrandDetail.tsx:127:27",
+													"data-prohibitions": "[editContent]",
+													className: "flex items-center gap-2",
+													children: [
+														/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Phone, {
+															"data-uid": "src/pages/BrandDetail.tsx:128:29",
+															"data-prohibitions": "[editContent]",
+															className: "h-4 w-4 text-slate-400"
+														}),
+														" ",
+														c.whatsapp
+													]
+												})]
+											})
+										]
+									}, c.id);
+								}), linkedContacts.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+									"data-uid": "src/pages/BrandDetail.tsx:136:19",
+									"data-prohibitions": "[]",
+									className: "col-span-full p-8 text-center text-slate-500 border border-dashed rounded-lg bg-white",
+									children: "Nenhum contato vinculado."
+								})]
+							})
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsContent, {
+							"data-uid": "src/pages/BrandDetail.tsx:142:13",
+							"data-prohibitions": "[editContent]",
+							value: "history",
+							className: "mt-6",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								"data-uid": "src/pages/BrandDetail.tsx:143:15",
+								"data-prohibitions": "[editContent]",
+								className: "space-y-4",
+								children: [inscriptions.map((insc) => {
+									const ed = editions.find((e) => e.id === insc.editionId);
+									return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Card, {
+										"data-uid": "src/pages/BrandDetail.tsx:147:21",
+										"data-prohibitions": "[editContent]",
+										className: "hover:shadow-md transition",
+										children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
+											"data-uid": "src/pages/BrandDetail.tsx:148:23",
+											"data-prohibitions": "[editContent]",
+											className: "flex flex-col sm:flex-row sm:items-center justify-between p-4 gap-4",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+												"data-uid": "src/pages/BrandDetail.tsx:149:25",
+												"data-prohibitions": "[editContent]",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h4", {
+													"data-uid": "src/pages/BrandDetail.tsx:150:27",
+													"data-prohibitions": "[editContent]",
+													className: "font-semibold text-slate-800 flex items-center gap-2 hover:underline",
+													children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Link, {
+														"data-uid": "src/pages/BrandDetail.tsx:151:29",
+														"data-prohibitions": "[editContent]",
+														to: `/inscricoes/${insc.id}`,
+														className: "flex items-center gap-2",
+														children: [
+															/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Calendar, {
+																"data-uid": "src/pages/BrandDetail.tsx:152:31",
+																"data-prohibitions": "[editContent]",
+																className: "h-4 w-4 text-primary"
+															}),
+															" ",
+															ed?.name || "Edição Desconhecida"
+														]
+													})
+												}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+													"data-uid": "src/pages/BrandDetail.tsx:156:27",
+													"data-prohibitions": "[editContent]",
+													className: "text-sm text-slate-500 mt-1",
+													children: ["Inscrito em: ", new Date(insc.createdAt).toLocaleDateString("pt-BR")]
+												})]
+											}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(StatusBadge, {
+												"data-uid": "src/pages/BrandDetail.tsx:160:25",
+												"data-prohibitions": "[editContent]",
+												status: insc.status
+											})]
+										})
+									}, insc.id);
+								}), inscriptions.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+									"data-uid": "src/pages/BrandDetail.tsx:166:19",
+									"data-prohibitions": "[]",
+									className: "p-8 text-center text-slate-500 border border-dashed rounded-lg bg-white",
+									children: "Nenhuma participação registrada."
+								})]
+							})
+						})
+					]
+				})
+			})]
 		})]
 	});
 }
@@ -30586,55 +30905,56 @@ function InscriptionDialog({ children, inscription, prefilledEditionId }) {
 				...i,
 				...d
 			} : i) });
-			addAuditLog("Editou", "Inscrição", `Inscrição da marca atualizada`);
+			addAuditLog("Editou", "Inscrição", `Inscrição da marca atualizada via painel`);
 		} else {
 			set({ items: [{
 				...d,
 				id: Date.now().toString(),
+				createdAt: (/* @__PURE__ */ new Date()).toISOString(),
 				deletedAt: null
 			}, ...items] });
-			addAuditLog("Criou", "Inscrição", `Nova inscrição registrada`);
+			addAuditLog("Criou", "Inscrição", `Nova inscrição registrada manualmente`);
 		}
 		toast$1({ description: "Salvo com sucesso" });
 		setOpen(false);
 	};
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Dialog, {
-		"data-uid": "src/components/forms/InscriptionDialog.tsx:58:5",
+		"data-uid": "src/components/forms/InscriptionDialog.tsx:68:5",
 		"data-prohibitions": "[editContent]",
 		open,
 		onOpenChange: setOpen,
 		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(DialogTrigger, {
-			"data-uid": "src/components/forms/InscriptionDialog.tsx:59:7",
+			"data-uid": "src/components/forms/InscriptionDialog.tsx:69:7",
 			"data-prohibitions": "[editContent]",
 			asChild: true,
 			children
 		}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(DialogContent, {
-			"data-uid": "src/components/forms/InscriptionDialog.tsx:60:7",
+			"data-uid": "src/components/forms/InscriptionDialog.tsx:70:7",
 			"data-prohibitions": "[editContent]",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(DialogHeader, {
-				"data-uid": "src/components/forms/InscriptionDialog.tsx:61:9",
+				"data-uid": "src/components/forms/InscriptionDialog.tsx:71:9",
 				"data-prohibitions": "[editContent]",
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(DialogTitle, {
-					"data-uid": "src/components/forms/InscriptionDialog.tsx:62:11",
+					"data-uid": "src/components/forms/InscriptionDialog.tsx:72:11",
 					"data-prohibitions": "[editContent]",
-					children: inscription ? "Editar Inscrição" : "Nova Inscrição"
+					children: inscription ? "Editar Inscrição" : "Inscrição Manual"
 				})
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
-				"data-uid": "src/components/forms/InscriptionDialog.tsx:64:9",
+				"data-uid": "src/components/forms/InscriptionDialog.tsx:74:9",
 				"data-prohibitions": "[editContent]",
 				onSubmit,
 				className: "grid gap-4 mt-2",
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						"data-uid": "src/components/forms/InscriptionDialog.tsx:65:11",
+						"data-uid": "src/components/forms/InscriptionDialog.tsx:75:11",
 						"data-prohibitions": "[editContent]",
 						className: "grid gap-2",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
-							"data-uid": "src/components/forms/InscriptionDialog.tsx:66:13",
+							"data-uid": "src/components/forms/InscriptionDialog.tsx:76:13",
 							"data-prohibitions": "[]",
 							children: "Edição *"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
-							"data-uid": "src/components/forms/InscriptionDialog.tsx:67:13",
+							"data-uid": "src/components/forms/InscriptionDialog.tsx:77:13",
 							"data-prohibitions": "[editContent]",
 							name: "editionId",
 							required: true,
@@ -30642,13 +30962,13 @@ function InscriptionDialog({ children, inscription, prefilledEditionId }) {
 							className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm focus-visible:ring-2 focus-visible:ring-ring",
 							disabled: !!inscription,
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-								"data-uid": "src/components/forms/InscriptionDialog.tsx:74:15",
+								"data-uid": "src/components/forms/InscriptionDialog.tsx:84:15",
 								"data-prohibitions": "[]",
 								value: "",
 								disabled: true,
 								children: "Selecione..."
 							}), editions.map((e) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-								"data-uid": "src/components/forms/InscriptionDialog.tsx:78:17",
+								"data-uid": "src/components/forms/InscriptionDialog.tsx:88:17",
 								"data-prohibitions": "[editContent]",
 								value: e.id,
 								children: e.name
@@ -30656,15 +30976,15 @@ function InscriptionDialog({ children, inscription, prefilledEditionId }) {
 						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						"data-uid": "src/components/forms/InscriptionDialog.tsx:84:11",
+						"data-uid": "src/components/forms/InscriptionDialog.tsx:94:11",
 						"data-prohibitions": "[editContent]",
 						className: "grid gap-2",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
-							"data-uid": "src/components/forms/InscriptionDialog.tsx:85:13",
+							"data-uid": "src/components/forms/InscriptionDialog.tsx:95:13",
 							"data-prohibitions": "[]",
 							children: "Marca *"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
-							"data-uid": "src/components/forms/InscriptionDialog.tsx:86:13",
+							"data-uid": "src/components/forms/InscriptionDialog.tsx:96:13",
 							"data-prohibitions": "[editContent]",
 							name: "brandId",
 							required: true,
@@ -30672,73 +30992,71 @@ function InscriptionDialog({ children, inscription, prefilledEditionId }) {
 							className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm focus-visible:ring-2 focus-visible:ring-ring",
 							disabled: !!inscription,
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-								"data-uid": "src/components/forms/InscriptionDialog.tsx:93:15",
+								"data-uid": "src/components/forms/InscriptionDialog.tsx:103:15",
 								"data-prohibitions": "[]",
 								value: "",
 								disabled: true,
 								children: "Selecione..."
 							}), brands.map((b) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("option", {
-								"data-uid": "src/components/forms/InscriptionDialog.tsx:97:17",
+								"data-uid": "src/components/forms/InscriptionDialog.tsx:107:17",
 								"data-prohibitions": "[editContent]",
 								value: b.id,
 								children: [
 									b.name,
 									" (",
-									b.cnpj,
+									b.cnpj || b.instagram,
 									")"
 								]
 							}, b.id))]
 						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						"data-uid": "src/components/forms/InscriptionDialog.tsx:103:11",
+						"data-uid": "src/components/forms/InscriptionDialog.tsx:113:11",
 						"data-prohibitions": "[]",
 						className: "grid gap-2",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
-							"data-uid": "src/components/forms/InscriptionDialog.tsx:104:13",
+							"data-uid": "src/components/forms/InscriptionDialog.tsx:114:13",
 							"data-prohibitions": "[]",
-							children: "Categoria *"
+							children: "Categoria do Estande"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
-							"data-uid": "src/components/forms/InscriptionDialog.tsx:105:13",
+							"data-uid": "src/components/forms/InscriptionDialog.tsx:115:13",
 							"data-prohibitions": "[]",
 							name: "category",
-							required: true,
 							defaultValue: inscription?.category || "",
 							className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm focus-visible:ring-2 focus-visible:ring-ring",
 							children: [
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:111:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:120:15",
 									"data-prohibitions": "[]",
 									value: "",
-									disabled: true,
-									children: "Selecione..."
+									children: "Não Definida"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:114:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:121:15",
 									"data-prohibitions": "[]",
 									value: "Vestuário",
 									children: "Vestuário"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:115:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:122:15",
 									"data-prohibitions": "[]",
 									value: "Acessórios",
 									children: "Acessórios"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:116:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:123:15",
 									"data-prohibitions": "[]",
 									value: "Gastronomia",
 									children: "Gastronomia"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:117:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:124:15",
 									"data-prohibitions": "[]",
 									value: "Decoração",
 									children: "Decoração"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:118:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:125:15",
 									"data-prohibitions": "[]",
 									value: "Arte",
 									children: "Arte"
@@ -30747,48 +31065,46 @@ function InscriptionDialog({ children, inscription, prefilledEditionId }) {
 						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						"data-uid": "src/components/forms/InscriptionDialog.tsx:121:11",
+						"data-uid": "src/components/forms/InscriptionDialog.tsx:128:11",
 						"data-prohibitions": "[]",
 						className: "grid gap-2",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
-							"data-uid": "src/components/forms/InscriptionDialog.tsx:122:13",
+							"data-uid": "src/components/forms/InscriptionDialog.tsx:129:13",
 							"data-prohibitions": "[]",
-							children: "Tamanho do Estande *"
+							children: "Tamanho do Estande"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
-							"data-uid": "src/components/forms/InscriptionDialog.tsx:123:13",
+							"data-uid": "src/components/forms/InscriptionDialog.tsx:130:13",
 							"data-prohibitions": "[]",
 							name: "size",
-							required: true,
 							defaultValue: inscription?.size || "",
 							className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm focus-visible:ring-2 focus-visible:ring-ring",
 							children: [
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:129:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:135:15",
 									"data-prohibitions": "[]",
 									value: "",
-									disabled: true,
-									children: "Selecione..."
+									children: "Não Definido"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:132:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:136:15",
 									"data-prohibitions": "[]",
 									value: "1x1m",
 									children: "1x1m"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:133:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:137:15",
 									"data-prohibitions": "[]",
 									value: "2x2m",
 									children: "2x2m"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:134:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:138:15",
 									"data-prohibitions": "[]",
 									value: "3x3m",
 									children: "3x3m"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:135:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:139:15",
 									"data-prohibitions": "[]",
 									value: "Customizado",
 									children: "Customizado"
@@ -30797,46 +31113,46 @@ function InscriptionDialog({ children, inscription, prefilledEditionId }) {
 						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						"data-uid": "src/components/forms/InscriptionDialog.tsx:138:11",
+						"data-uid": "src/components/forms/InscriptionDialog.tsx:142:11",
 						"data-prohibitions": "[]",
 						className: "grid gap-2",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
-							"data-uid": "src/components/forms/InscriptionDialog.tsx:139:13",
+							"data-uid": "src/components/forms/InscriptionDialog.tsx:143:13",
 							"data-prohibitions": "[]",
 							children: "Status"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
-							"data-uid": "src/components/forms/InscriptionDialog.tsx:140:13",
+							"data-uid": "src/components/forms/InscriptionDialog.tsx:144:13",
 							"data-prohibitions": "[]",
 							name: "status",
 							defaultValue: inscription?.status || "Inscrito",
 							className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm focus-visible:ring-2 focus-visible:ring-ring",
 							children: [
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:145:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:149:15",
 									"data-prohibitions": "[]",
 									value: "Inscrito",
 									children: "Inscrito"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:146:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:150:15",
 									"data-prohibitions": "[]",
 									value: "Em Análise",
 									children: "Em Análise"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:147:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:151:15",
 									"data-prohibitions": "[]",
 									value: "Aprovado",
 									children: "Aprovado"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:148:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:152:15",
 									"data-prohibitions": "[]",
 									value: "Em Negociação",
 									children: "Em Negociação"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-									"data-uid": "src/components/forms/InscriptionDialog.tsx:149:15",
+									"data-uid": "src/components/forms/InscriptionDialog.tsx:153:15",
 									"data-prohibitions": "[]",
 									value: "Reprovado",
 									children: "Reprovado"
@@ -30845,7 +31161,7 @@ function InscriptionDialog({ children, inscription, prefilledEditionId }) {
 						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-						"data-uid": "src/components/forms/InscriptionDialog.tsx:152:11",
+						"data-uid": "src/components/forms/InscriptionDialog.tsx:156:11",
 						"data-prohibitions": "[]",
 						type: "submit",
 						className: "mt-2",
@@ -30863,213 +31179,1636 @@ function Inscriptions() {
 	const { selectedEditionId } = useAppStore.get();
 	const editions = useEditionStore.get().items;
 	const brands = useBrandStore.get().items;
-	const filtered = selectedEditionId === "all" ? items.filter((i) => !i.deletedAt) : items.filter((i) => !i.deletedAt && i.editionId === selectedEditionId);
+	const contacts = useContactStore.get().items;
+	const [search, setSearch] = (0, import_react.useState)("");
+	const [filterEdition, setFilterEdition] = (0, import_react.useState)(selectedEditionId);
+	const [filterStatus, setFilterStatus] = (0, import_react.useState)("all");
+	const [filterSegment, setFilterSegment] = (0, import_react.useState)("all");
+	const [filterCity, setFilterCity] = (0, import_react.useState)("");
+	const [filterState, setFilterState] = (0, import_react.useState)("");
+	const filtered = (0, import_react.useMemo)(() => {
+		return items.filter((i) => !i.deletedAt).filter((insc) => {
+			const brand = brands.find((b) => b.id === insc.brandId);
+			const contact = contacts.find((c) => c.id === insc.contactId);
+			if (filterEdition !== "all" && insc.editionId !== filterEdition) return false;
+			if (filterStatus !== "all" && insc.status !== filterStatus) return false;
+			if (filterSegment !== "all" && brand?.mainSegment !== filterSegment) return false;
+			if (filterCity && !brand?.city?.toLowerCase().includes(filterCity.toLowerCase())) return false;
+			if (filterState && !brand?.state?.toLowerCase().includes(filterState.toLowerCase())) return false;
+			if (search) {
+				const q = search.toLowerCase();
+				const matchName = brand?.name.toLowerCase().includes(q);
+				const matchIg = brand?.instagram.toLowerCase().includes(q);
+				const matchEmail = contact?.email?.toLowerCase().includes(q);
+				const matchPhone = contact?.whatsapp?.replace(/\D/g, "").includes(q.replace(/\D/g, ""));
+				if (!matchName && !matchIg && !matchEmail && !matchPhone) return false;
+			}
+			return true;
+		}).sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
+	}, [
+		items,
+		brands,
+		contacts,
+		search,
+		filterEdition,
+		filterStatus,
+		filterSegment,
+		filterCity,
+		filterState
+	]);
 	const del = (id) => {
 		if (confirm("Remover inscrição?")) {
 			set({ items: items.map((i) => i.id === id ? {
 				...i,
 				deletedAt: (/* @__PURE__ */ new Date()).toISOString()
 			} : i) });
-			addAuditLog("Excluiu", "Inscrição", `Inscrição removida`);
+			addAuditLog("Excluiu", "Inscrição", `Inscrição removida do painel`);
 			toast$1({ description: "Removida com sucesso" });
 		}
 	};
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		"data-uid": "src/pages/Inscriptions.tsx:45:5",
+		"data-uid": "src/pages/Inscriptions.tsx:89:5",
 		"data-prohibitions": "[editContent]",
 		className: "space-y-6 animate-fade-in-up",
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				"data-uid": "src/pages/Inscriptions.tsx:46:7",
-				"data-prohibitions": "[editContent]",
+				"data-uid": "src/pages/Inscriptions.tsx:90:7",
+				"data-prohibitions": "[]",
 				className: "flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					"data-uid": "src/pages/Inscriptions.tsx:47:9",
-					"data-prohibitions": "[editContent]",
+					"data-uid": "src/pages/Inscriptions.tsx:91:9",
+					"data-prohibitions": "[]",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
-						"data-uid": "src/pages/Inscriptions.tsx:48:11",
+						"data-uid": "src/pages/Inscriptions.tsx:92:11",
 						"data-prohibitions": "[]",
 						className: "text-2xl font-bold text-slate-800",
-						children: "Inscrições"
+						children: "Painel de Inscrições"
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-						"data-uid": "src/pages/Inscriptions.tsx:49:11",
-						"data-prohibitions": "[editContent]",
+						"data-uid": "src/pages/Inscriptions.tsx:93:11",
+						"data-prohibitions": "[]",
 						className: "text-sm text-slate-500",
-						children: selectedEditionId === "all" ? "Mostrando inscrições de todas as edições. Utilize o filtro no topo." : `Inscrições para a edição selecionada.`
+						children: "Gestão de formulários recebidos."
 					})]
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(InscriptionDialog, {
-					"data-uid": "src/pages/Inscriptions.tsx:55:9",
+					"data-uid": "src/pages/Inscriptions.tsx:95:9",
 					"data-prohibitions": "[]",
 					prefilledEditionId: selectedEditionId === "all" ? void 0 : selectedEditionId,
 					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
-						"data-uid": "src/pages/Inscriptions.tsx:58:11",
+						"data-uid": "src/pages/Inscriptions.tsx:98:11",
 						"data-prohibitions": "[]",
 						className: "gap-2",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Plus, {
-							"data-uid": "src/pages/Inscriptions.tsx:59:13",
+							"data-uid": "src/pages/Inscriptions.tsx:99:13",
 							"data-prohibitions": "[editContent]",
 							className: "h-4 w-4"
-						}), " Nova Inscrição"]
+						}), " Inscrição Manual"]
 					})
 				})]
 			}),
-			selectedEditionId === "all" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				"data-uid": "src/pages/Inscriptions.tsx:65:9",
-				"data-prohibitions": "[]",
-				className: "bg-blue-50 text-blue-800 p-4 rounded-lg flex items-center gap-3 text-sm",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
-					"data-uid": "src/pages/Inscriptions.tsx:66:11",
-					"data-prohibitions": "[editContent]",
-					className: "h-5 w-5 shrink-0"
-				}), "Para uma melhor gestão, selecione uma edição específica no cabeçalho."]
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				"data-uid": "src/pages/Inscriptions.tsx:104:7",
+				"data-prohibitions": "[editContent]",
+				className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+						"data-uid": "src/pages/Inscriptions.tsx:105:9",
+						"data-prohibitions": "[editContent]",
+						placeholder: "Buscar marca, email...",
+						value: search,
+						onChange: (e) => setSearch(e.target.value),
+						className: "lg:col-span-2"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+						"data-uid": "src/pages/Inscriptions.tsx:111:9",
+						"data-prohibitions": "[editContent]",
+						value: filterEdition,
+						onChange: (e) => setFilterEdition(e.target.value),
+						className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+							"data-uid": "src/pages/Inscriptions.tsx:116:11",
+							"data-prohibitions": "[]",
+							value: "all",
+							children: "Todas Edições"
+						}), editions.map((e) => !e.deletedAt && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+							"data-uid": "src/pages/Inscriptions.tsx:120:17",
+							"data-prohibitions": "[editContent]",
+							value: e.id,
+							children: e.name
+						}, e.id))]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+						"data-uid": "src/pages/Inscriptions.tsx:126:9",
+						"data-prohibitions": "[]",
+						value: filterStatus,
+						onChange: (e) => setFilterStatus(e.target.value),
+						className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								"data-uid": "src/pages/Inscriptions.tsx:131:11",
+								"data-prohibitions": "[]",
+								value: "all",
+								children: "Todos Status"
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								"data-uid": "src/pages/Inscriptions.tsx:132:11",
+								"data-prohibitions": "[]",
+								value: "Inscrito",
+								children: "Inscrito"
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								"data-uid": "src/pages/Inscriptions.tsx:133:11",
+								"data-prohibitions": "[]",
+								value: "Em Análise",
+								children: "Em Análise"
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								"data-uid": "src/pages/Inscriptions.tsx:134:11",
+								"data-prohibitions": "[]",
+								value: "Aprovado",
+								children: "Aprovado"
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								"data-uid": "src/pages/Inscriptions.tsx:135:11",
+								"data-prohibitions": "[]",
+								value: "Reprovado",
+								children: "Reprovado"
+							})
+						]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+						"data-uid": "src/pages/Inscriptions.tsx:137:9",
+						"data-prohibitions": "[editContent]",
+						placeholder: "Cidade",
+						value: filterCity,
+						onChange: (e) => setFilterCity(e.target.value)
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+						"data-uid": "src/pages/Inscriptions.tsx:142:9",
+						"data-prohibitions": "[editContent]",
+						placeholder: "UF",
+						value: filterState,
+						onChange: (e) => setFilterState(e.target.value),
+						maxLength: 2
+					})
+				]
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-				"data-uid": "src/pages/Inscriptions.tsx:71:7",
+				"data-uid": "src/pages/Inscriptions.tsx:150:7",
 				"data-prohibitions": "[editContent]",
 				className: "border rounded-lg bg-white shadow-sm overflow-hidden",
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Table, {
-					"data-uid": "src/pages/Inscriptions.tsx:72:9",
+					"data-uid": "src/pages/Inscriptions.tsx:151:9",
 					"data-prohibitions": "[editContent]",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHeader, {
-						"data-uid": "src/pages/Inscriptions.tsx:73:11",
-						"data-prohibitions": "[editContent]",
+						"data-uid": "src/pages/Inscriptions.tsx:152:11",
+						"data-prohibitions": "[]",
 						className: "bg-slate-50",
 						children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TableRow, {
-							"data-uid": "src/pages/Inscriptions.tsx:74:13",
-							"data-prohibitions": "[editContent]",
+							"data-uid": "src/pages/Inscriptions.tsx:153:13",
+							"data-prohibitions": "[]",
 							children: [
-								selectedEditionId === "all" && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
-									"data-uid": "src/pages/Inscriptions.tsx:75:47",
-									"data-prohibitions": "[]",
-									children: "Edição"
-								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
-									"data-uid": "src/pages/Inscriptions.tsx:76:15",
+									"data-uid": "src/pages/Inscriptions.tsx:154:15",
 									"data-prohibitions": "[]",
 									children: "Marca Expositiva"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
-									"data-uid": "src/pages/Inscriptions.tsx:77:15",
+									"data-uid": "src/pages/Inscriptions.tsx:155:15",
 									"data-prohibitions": "[]",
-									children: "Categoria"
+									children: "Responsável"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
-									"data-uid": "src/pages/Inscriptions.tsx:78:15",
+									"data-uid": "src/pages/Inscriptions.tsx:156:15",
 									"data-prohibitions": "[]",
-									children: "Estande"
+									children: "Contato"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
-									"data-uid": "src/pages/Inscriptions.tsx:79:15",
+									"data-uid": "src/pages/Inscriptions.tsx:157:15",
+									"data-prohibitions": "[]",
+									children: "Segmento"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
+									"data-uid": "src/pages/Inscriptions.tsx:158:15",
+									"data-prohibitions": "[]",
+									children: "Local"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
+									"data-uid": "src/pages/Inscriptions.tsx:159:15",
 									"data-prohibitions": "[]",
 									children: "Status"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
-									"data-uid": "src/pages/Inscriptions.tsx:80:15",
+									"data-uid": "src/pages/Inscriptions.tsx:160:15",
 									"data-prohibitions": "[]",
-									className: "w-[100px] text-right",
+									children: "Data"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
+									"data-uid": "src/pages/Inscriptions.tsx:161:15",
+									"data-prohibitions": "[]",
+									className: "w-[120px] text-right",
 									children: "Ações"
 								})
 							]
 						})
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TableBody, {
-						"data-uid": "src/pages/Inscriptions.tsx:83:11",
+						"data-uid": "src/pages/Inscriptions.tsx:164:11",
 						"data-prohibitions": "[editContent]",
 						children: [filtered.map((insc) => {
 							const brand = brands.find((b) => b.id === insc.brandId);
-							const ed = editions.find((e) => e.id === insc.editionId);
+							const contact = contacts.find((c) => c.id === insc.contactId);
 							return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TableRow, {
-								"data-uid": "src/pages/Inscriptions.tsx:88:17",
+								"data-uid": "src/pages/Inscriptions.tsx:169:17",
 								"data-prohibitions": "[editContent]",
 								children: [
-									selectedEditionId === "all" && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-										"data-uid": "src/pages/Inscriptions.tsx:90:21",
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TableCell, {
+										"data-uid": "src/pages/Inscriptions.tsx:170:19",
 										"data-prohibitions": "[editContent]",
-										className: "text-slate-600 text-sm font-medium",
-										children: ed?.name
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											"data-uid": "src/pages/Inscriptions.tsx:171:21",
+											"data-prohibitions": "[editContent]",
+											className: "font-semibold text-slate-800",
+											children: brand?.name || "Excluída"
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											"data-uid": "src/pages/Inscriptions.tsx:172:21",
+											"data-prohibitions": "[editContent]",
+											className: "text-xs text-slate-500",
+											children: brand?.instagram
+										})]
 									}),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-										"data-uid": "src/pages/Inscriptions.tsx:92:19",
+										"data-uid": "src/pages/Inscriptions.tsx:174:19",
 										"data-prohibitions": "[editContent]",
-										className: "font-semibold text-slate-800",
-										children: brand?.name || "Marca Excluída"
+										className: "text-sm",
+										children: contact?.name || "-"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TableCell, {
+										"data-uid": "src/pages/Inscriptions.tsx:175:19",
+										"data-prohibitions": "[editContent]",
+										className: "text-xs text-slate-600",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											"data-uid": "src/pages/Inscriptions.tsx:176:21",
+											"data-prohibitions": "[editContent]",
+											children: contact?.email
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											"data-uid": "src/pages/Inscriptions.tsx:177:21",
+											"data-prohibitions": "[editContent]",
+											children: contact?.whatsapp
+										})]
 									}),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-										"data-uid": "src/pages/Inscriptions.tsx:95:19",
+										"data-uid": "src/pages/Inscriptions.tsx:179:19",
 										"data-prohibitions": "[editContent]",
-										className: "text-slate-600 text-sm",
-										children: insc.category
+										className: "text-sm capitalize",
+										children: brand?.mainSegment?.replace("_", " ") || "-"
 									}),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-										"data-uid": "src/pages/Inscriptions.tsx:96:19",
+										"data-uid": "src/pages/Inscriptions.tsx:182:19",
 										"data-prohibitions": "[editContent]",
-										className: "text-slate-600 text-sm font-mono",
-										children: insc.size
+										className: "text-sm",
+										children: brand?.city ? `${brand.city}/${brand.state}` : "-"
 									}),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-										"data-uid": "src/pages/Inscriptions.tsx:97:19",
+										"data-uid": "src/pages/Inscriptions.tsx:185:19",
 										"data-prohibitions": "[]",
 										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(StatusBadge, {
-											"data-uid": "src/pages/Inscriptions.tsx:98:21",
+											"data-uid": "src/pages/Inscriptions.tsx:186:21",
 											"data-prohibitions": "[editContent]",
 											status: insc.status
 										})
 									}),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-										"data-uid": "src/pages/Inscriptions.tsx:100:19",
+										"data-uid": "src/pages/Inscriptions.tsx:188:19",
+										"data-prohibitions": "[editContent]",
+										className: "text-sm text-slate-500",
+										children: new Date(insc.createdAt).toLocaleDateString("pt-BR")
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
+										"data-uid": "src/pages/Inscriptions.tsx:191:19",
 										"data-prohibitions": "[]",
 										className: "text-right",
 										children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-											"data-uid": "src/pages/Inscriptions.tsx:101:21",
+											"data-uid": "src/pages/Inscriptions.tsx:192:21",
 											"data-prohibitions": "[]",
 											className: "flex items-center justify-end gap-1",
-											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(InscriptionDialog, {
-												"data-uid": "src/pages/Inscriptions.tsx:102:23",
-												"data-prohibitions": "[]",
-												inscription: insc,
-												children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-													"data-uid": "src/pages/Inscriptions.tsx:103:25",
+											children: [
+												/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+													"data-uid": "src/pages/Inscriptions.tsx:193:23",
 													"data-prohibitions": "[]",
 													variant: "ghost",
 													size: "icon",
-													className: "h-8 w-8 text-slate-500",
-													children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(SquarePen, {
-														"data-uid": "src/pages/Inscriptions.tsx:104:27",
+													className: "h-8 w-8 text-primary",
+													asChild: true,
+													children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {
+														"data-uid": "src/pages/Inscriptions.tsx:194:25",
+														"data-prohibitions": "[]",
+														to: `/inscricoes/${insc.id}`,
+														children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Eye, {
+															"data-uid": "src/pages/Inscriptions.tsx:195:27",
+															"data-prohibitions": "[editContent]",
+															className: "h-4 w-4"
+														})
+													})
+												}),
+												/* @__PURE__ */ (0, import_jsx_runtime.jsx)(InscriptionDialog, {
+													"data-uid": "src/pages/Inscriptions.tsx:198:23",
+													"data-prohibitions": "[]",
+													inscription: insc,
+													children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+														"data-uid": "src/pages/Inscriptions.tsx:199:25",
+														"data-prohibitions": "[]",
+														variant: "ghost",
+														size: "icon",
+														className: "h-8 w-8 text-slate-500",
+														children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(SquarePen, {
+															"data-uid": "src/pages/Inscriptions.tsx:200:27",
+															"data-prohibitions": "[editContent]",
+															className: "h-4 w-4"
+														})
+													})
+												}),
+												/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+													"data-uid": "src/pages/Inscriptions.tsx:203:23",
+													"data-prohibitions": "[]",
+													variant: "ghost",
+													size: "icon",
+													className: "h-8 w-8 text-slate-500 hover:text-red-600",
+													onClick: () => del(insc.id),
+													children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Trash2, {
+														"data-uid": "src/pages/Inscriptions.tsx:209:25",
 														"data-prohibitions": "[editContent]",
 														className: "h-4 w-4"
 													})
 												})
-											}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-												"data-uid": "src/pages/Inscriptions.tsx:107:23",
-												"data-prohibitions": "[]",
-												variant: "ghost",
-												size: "icon",
-												className: "h-8 w-8 text-slate-500 hover:text-red-600",
-												onClick: () => del(insc.id),
-												children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Trash2, {
-													"data-uid": "src/pages/Inscriptions.tsx:113:25",
-													"data-prohibitions": "[editContent]",
-													className: "h-4 w-4"
-												})
-											})]
+											]
 										})
 									})
 								]
 							}, insc.id);
 						}), filtered.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableRow, {
-							"data-uid": "src/pages/Inscriptions.tsx:121:15",
+							"data-uid": "src/pages/Inscriptions.tsx:217:15",
 							"data-prohibitions": "[]",
 							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-								"data-uid": "src/pages/Inscriptions.tsx:122:17",
+								"data-uid": "src/pages/Inscriptions.tsx:218:17",
 								"data-prohibitions": "[]",
-								colSpan: 6,
+								colSpan: 8,
 								className: "text-center py-8 text-slate-500",
-								children: "Nenhuma inscrição encontrada para os filtros atuais."
+								children: "Nenhuma inscrição encontrada."
 							})
 						})]
 					})]
 				})
 			})
 		]
+	});
+}
+//#endregion
+//#region src/pages/InscriptionDetail.tsx
+function InscriptionDetail() {
+	const { id } = useParams();
+	const { items: inscriptions } = useInscriptionStore.get();
+	const insc = inscriptions.find((i) => i.id === id && !i.deletedAt);
+	if (!insc) return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+		"data-uid": "src/pages/InscriptionDetail.tsx:27:21",
+		"data-prohibitions": "[]",
+		className: "p-8 text-center text-slate-500",
+		children: "Inscrição não encontrada."
+	});
+	const brand = useBrandStore.get().items.find((b) => b.id === insc.brandId);
+	const contact = useContactStore.get().items.find((c) => c.id === insc.contactId);
+	const edition = useEditionStore.get().items.find((e) => e.id === insc.editionId);
+	const history = inscriptions.filter((i) => i.brandId === insc.brandId && i.id !== insc.id && !i.deletedAt);
+	const editions = useEditionStore.get().items;
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		"data-uid": "src/pages/InscriptionDetail.tsx:39:5",
+		"data-prohibitions": "[editContent]",
+		className: "space-y-6 animate-fade-in-up max-w-5xl mx-auto",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				"data-uid": "src/pages/InscriptionDetail.tsx:40:7",
+				"data-prohibitions": "[editContent]",
+				className: "flex items-center gap-4",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+					"data-uid": "src/pages/InscriptionDetail.tsx:41:9",
+					"data-prohibitions": "[]",
+					variant: "outline",
+					size: "icon",
+					asChild: true,
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {
+						"data-uid": "src/pages/InscriptionDetail.tsx:42:11",
+						"data-prohibitions": "[]",
+						to: "/inscricoes",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowLeft, {
+							"data-uid": "src/pages/InscriptionDetail.tsx:43:13",
+							"data-prohibitions": "[editContent]",
+							className: "h-4 w-4"
+						})
+					})
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					"data-uid": "src/pages/InscriptionDetail.tsx:46:9",
+					"data-prohibitions": "[editContent]",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h1", {
+						"data-uid": "src/pages/InscriptionDetail.tsx:47:11",
+						"data-prohibitions": "[editContent]",
+						className: "text-2xl font-bold text-slate-800 flex items-center gap-3",
+						children: [
+							"Inscrição: ",
+							brand?.name || "Marca Desconhecida",
+							" ",
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(StatusBadge, {
+								"data-uid": "src/pages/InscriptionDetail.tsx:49:13",
+								"data-prohibitions": "[editContent]",
+								status: insc.status,
+								className: "text-xs"
+							})
+						]
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+						"data-uid": "src/pages/InscriptionDetail.tsx:51:11",
+						"data-prohibitions": "[editContent]",
+						className: "text-sm text-slate-500 mt-0.5 flex items-center gap-2",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Calendar, {
+								"data-uid": "src/pages/InscriptionDetail.tsx:52:13",
+								"data-prohibitions": "[editContent]",
+								className: "h-4 w-4"
+							}),
+							" ",
+							edition?.name || "Edição Removida",
+							" • Recebido em:",
+							" ",
+							new Date(insc.createdAt).toLocaleString("pt-BR")
+						]
+					})]
+				})]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				"data-uid": "src/pages/InscriptionDetail.tsx:58:7",
+				"data-prohibitions": "[editContent]",
+				className: "grid grid-cols-1 lg:grid-cols-2 gap-6",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
+						"data-uid": "src/pages/InscriptionDetail.tsx:59:9",
+						"data-prohibitions": "[editContent]",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, {
+							"data-uid": "src/pages/InscriptionDetail.tsx:60:11",
+							"data-prohibitions": "[]",
+							className: "pb-3",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardTitle, {
+								"data-uid": "src/pages/InscriptionDetail.tsx:61:13",
+								"data-prohibitions": "[]",
+								className: "text-base flex items-center gap-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Store, {
+									"data-uid": "src/pages/InscriptionDetail.tsx:62:15",
+									"data-prohibitions": "[editContent]",
+									className: "h-4 w-4 text-primary"
+								}), " Dados da Marca"]
+							})
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
+							"data-uid": "src/pages/InscriptionDetail.tsx:65:11",
+							"data-prohibitions": "[editContent]",
+							className: "space-y-3 text-sm",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								"data-uid": "src/pages/InscriptionDetail.tsx:66:13",
+								"data-prohibitions": "[editContent]",
+								className: "grid grid-cols-2 gap-2",
+								children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:67:15",
+										"data-prohibitions": "[]",
+										className: "text-slate-500",
+										children: "Nome Fantasia:"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:68:15",
+										"data-prohibitions": "[editContent]",
+										className: "font-medium text-slate-900",
+										children: brand?.name
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:69:15",
+										"data-prohibitions": "[]",
+										className: "text-slate-500",
+										children: "Razão Social:"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:70:15",
+										"data-prohibitions": "[editContent]",
+										children: brand?.legalName || "-"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:71:15",
+										"data-prohibitions": "[]",
+										className: "text-slate-500",
+										children: "CNPJ:"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:72:15",
+										"data-prohibitions": "[editContent]",
+										className: "font-mono",
+										children: brand?.cnpj || "-"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:73:15",
+										"data-prohibitions": "[]",
+										className: "text-slate-500",
+										children: "Instagram:"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:74:15",
+										"data-prohibitions": "[editContent]",
+										className: "text-blue-600",
+										children: brand?.instagram
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:75:15",
+										"data-prohibitions": "[]",
+										className: "text-slate-500",
+										children: "Segmento Principal:"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:76:15",
+										"data-prohibitions": "[editContent]",
+										className: "capitalize",
+										children: brand?.mainSegment?.replace("_", " ") || "-"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:77:15",
+										"data-prohibitions": "[]",
+										className: "text-slate-500",
+										children: "Localização:"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:78:15",
+										"data-prohibitions": "[editContent]",
+										className: "flex items-center gap-1",
+										children: [
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MapPin, {
+												"data-uid": "src/pages/InscriptionDetail.tsx:79:17",
+												"data-prohibitions": "[editContent]",
+												className: "h-3 w-3"
+											}),
+											" ",
+											brand?.city,
+											"/",
+											brand?.state
+										]
+									})
+								]
+							}), brand?.description && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								"data-uid": "src/pages/InscriptionDetail.tsx:83:15",
+								"data-prohibitions": "[editContent]",
+								className: "pt-2 border-t mt-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									"data-uid": "src/pages/InscriptionDetail.tsx:84:17",
+									"data-prohibitions": "[]",
+									className: "text-slate-500 block mb-1",
+									children: "Descrição:"
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+									"data-uid": "src/pages/InscriptionDetail.tsx:85:17",
+									"data-prohibitions": "[editContent]",
+									className: "text-slate-700 leading-relaxed",
+									children: brand.description
+								})]
+							})]
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
+						"data-uid": "src/pages/InscriptionDetail.tsx:91:9",
+						"data-prohibitions": "[editContent]",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, {
+							"data-uid": "src/pages/InscriptionDetail.tsx:92:11",
+							"data-prohibitions": "[]",
+							className: "pb-3",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardTitle, {
+								"data-uid": "src/pages/InscriptionDetail.tsx:93:13",
+								"data-prohibitions": "[]",
+								className: "text-base flex items-center gap-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(User, {
+									"data-uid": "src/pages/InscriptionDetail.tsx:94:15",
+									"data-prohibitions": "[editContent]",
+									className: "h-4 w-4 text-primary"
+								}), " Dados do Responsável"]
+							})
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardContent, {
+							"data-uid": "src/pages/InscriptionDetail.tsx:97:11",
+							"data-prohibitions": "[editContent]",
+							className: "space-y-3 text-sm",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								"data-uid": "src/pages/InscriptionDetail.tsx:98:13",
+								"data-prohibitions": "[editContent]",
+								className: "grid grid-cols-2 gap-2",
+								children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:99:15",
+										"data-prohibitions": "[]",
+										className: "text-slate-500",
+										children: "Nome:"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:100:15",
+										"data-prohibitions": "[editContent]",
+										className: "font-medium text-slate-900",
+										children: contact?.name
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:101:15",
+										"data-prohibitions": "[]",
+										className: "text-slate-500",
+										children: "Cargo:"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:102:15",
+										"data-prohibitions": "[editContent]",
+										children: insc.roleInBrand || "-"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:103:15",
+										"data-prohibitions": "[]",
+										className: "text-slate-500 flex items-center gap-1",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mail, {
+											"data-uid": "src/pages/InscriptionDetail.tsx:104:17",
+											"data-prohibitions": "[editContent]",
+											className: "h-3 w-3"
+										}), " Email:"]
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:106:15",
+										"data-prohibitions": "[editContent]",
+										children: contact?.email
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:107:15",
+										"data-prohibitions": "[]",
+										className: "text-slate-500 flex items-center gap-1",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Phone, {
+											"data-uid": "src/pages/InscriptionDetail.tsx:108:17",
+											"data-prohibitions": "[editContent]",
+											className: "h-3 w-3"
+										}), " WhatsApp:"]
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:110:15",
+										"data-prohibitions": "[editContent]",
+										children: contact?.whatsapp
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:111:15",
+										"data-prohibitions": "[]",
+										className: "text-slate-500",
+										children: "Canal Preferido:"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:112:15",
+										"data-prohibitions": "[editContent]",
+										className: "capitalize",
+										children: insc.preferredChannel || "-"
+									})
+								]
+							})
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
+						"data-uid": "src/pages/InscriptionDetail.tsx:117:9",
+						"data-prohibitions": "[editContent]",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, {
+							"data-uid": "src/pages/InscriptionDetail.tsx:118:11",
+							"data-prohibitions": "[]",
+							className: "pb-3",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardTitle, {
+								"data-uid": "src/pages/InscriptionDetail.tsx:119:13",
+								"data-prohibitions": "[]",
+								className: "text-base flex items-center gap-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+									"data-uid": "src/pages/InscriptionDetail.tsx:120:15",
+									"data-prohibitions": "[editContent]",
+									className: "h-4 w-4 text-primary"
+								}), " Detalhes de Participação"]
+							})
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
+							"data-uid": "src/pages/InscriptionDetail.tsx:123:11",
+							"data-prohibitions": "[editContent]",
+							className: "space-y-3 text-sm",
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/InscriptionDetail.tsx:124:13",
+									"data-prohibitions": "[editContent]",
+									className: "grid grid-cols-2 gap-2",
+									children: [
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											"data-uid": "src/pages/InscriptionDetail.tsx:125:15",
+											"data-prohibitions": "[]",
+											className: "text-slate-500",
+											children: "Interesse em Estande:"
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											"data-uid": "src/pages/InscriptionDetail.tsx:126:15",
+											"data-prohibitions": "[editContent]",
+											className: "font-medium",
+											children: insc.interestedInBooth ? "Sim" : "Não"
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											"data-uid": "src/pages/InscriptionDetail.tsx:127:15",
+											"data-prohibitions": "[]",
+											className: "text-slate-500",
+											children: "Já participou antes?"
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											"data-uid": "src/pages/InscriptionDetail.tsx:128:15",
+											"data-prohibitions": "[editContent]",
+											className: "font-medium",
+											children: insc.hasParticipatedBefore ? "Sim" : "Não"
+										})
+									]
+								}),
+								insc.previousEditionsText && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/InscriptionDetail.tsx:131:15",
+									"data-prohibitions": "[editContent]",
+									className: "pt-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:132:17",
+										"data-prohibitions": "[]",
+										className: "text-slate-500 block mb-1",
+										children: "Edições Anteriores:"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:133:17",
+										"data-prohibitions": "[editContent]",
+										className: "text-slate-700",
+										children: insc.previousEditionsText
+									})]
+								}),
+								insc.generalNotes && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/InscriptionDetail.tsx:137:15",
+									"data-prohibitions": "[editContent]",
+									className: "pt-2 border-t mt-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:138:17",
+										"data-prohibitions": "[]",
+										className: "text-slate-500 block mb-1",
+										children: "Observações:"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:139:17",
+										"data-prohibitions": "[editContent]",
+										className: "text-slate-700 italic",
+										children: insc.generalNotes
+									})]
+								})
+							]
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
+						"data-uid": "src/pages/InscriptionDetail.tsx:145:9",
+						"data-prohibitions": "[editContent]",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, {
+							"data-uid": "src/pages/InscriptionDetail.tsx:146:11",
+							"data-prohibitions": "[]",
+							className: "pb-3",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardTitle, {
+								"data-uid": "src/pages/InscriptionDetail.tsx:147:13",
+								"data-prohibitions": "[]",
+								className: "text-base flex items-center gap-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SquareCheckBig, {
+									"data-uid": "src/pages/InscriptionDetail.tsx:148:15",
+									"data-prohibitions": "[editContent]",
+									className: "h-4 w-4 text-primary"
+								}), " Conformidade e Termos"]
+							})
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
+							"data-uid": "src/pages/InscriptionDetail.tsx:151:11",
+							"data-prohibitions": "[editContent]",
+							className: "space-y-3 text-sm",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								"data-uid": "src/pages/InscriptionDetail.tsx:152:13",
+								"data-prohibitions": "[editContent]",
+								className: "flex items-start gap-2 text-emerald-700 bg-emerald-50 p-2 rounded",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Clock, {
+									"data-uid": "src/pages/InscriptionDetail.tsx:153:15",
+									"data-prohibitions": "[editContent]",
+									className: "h-4 w-4 mt-0.5 shrink-0"
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/InscriptionDetail.tsx:154:15",
+									"data-prohibitions": "[editContent]",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:155:17",
+										"data-prohibitions": "[]",
+										children: "Consentimento LGPD"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:156:17",
+										"data-prohibitions": "[editContent]",
+										className: "text-xs mt-0.5",
+										children: [
+											"Aceito em:",
+											" ",
+											insc.lgpdConsentDate ? new Date(insc.lgpdConsentDate).toLocaleString("pt-BR") : "-"
+										]
+									})]
+								})]
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								"data-uid": "src/pages/InscriptionDetail.tsx:164:13",
+								"data-prohibitions": "[editContent]",
+								className: "flex items-start gap-2 text-emerald-700 bg-emerald-50 p-2 rounded",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Clock, {
+									"data-uid": "src/pages/InscriptionDetail.tsx:165:15",
+									"data-prohibitions": "[editContent]",
+									className: "h-4 w-4 mt-0.5 shrink-0"
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/InscriptionDetail.tsx:166:15",
+									"data-prohibitions": "[editContent]",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:167:17",
+										"data-prohibitions": "[]",
+										children: "Termos de Inscrição"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:168:17",
+										"data-prohibitions": "[editContent]",
+										className: "text-xs mt-0.5",
+										children: [
+											"Aceitos em:",
+											" ",
+											insc.termsAcceptedDate ? new Date(insc.termsAcceptedDate).toLocaleString("pt-BR") : "-"
+										]
+									})]
+								})]
+							})]
+						})]
+					})
+				]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
+				"data-uid": "src/pages/InscriptionDetail.tsx:180:7",
+				"data-prohibitions": "[editContent]",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, {
+					"data-uid": "src/pages/InscriptionDetail.tsx:181:9",
+					"data-prohibitions": "[]",
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardTitle, {
+						"data-uid": "src/pages/InscriptionDetail.tsx:182:11",
+						"data-prohibitions": "[]",
+						className: "text-base flex items-center gap-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Calendar, {
+							"data-uid": "src/pages/InscriptionDetail.tsx:183:13",
+							"data-prohibitions": "[editContent]",
+							className: "h-4 w-4 text-primary"
+						}), " Histórico da Marca"]
+					})
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardContent, {
+					"data-uid": "src/pages/InscriptionDetail.tsx:186:9",
+					"data-prohibitions": "[editContent]",
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						"data-uid": "src/pages/InscriptionDetail.tsx:187:11",
+						"data-prohibitions": "[editContent]",
+						className: "divide-y",
+						children: [history.map((h) => {
+							const hEd = editions.find((e) => e.id === h.editionId);
+							return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								"data-uid": "src/pages/InscriptionDetail.tsx:191:17",
+								"data-prohibitions": "[editContent]",
+								className: "py-3 flex justify-between items-center",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/InscriptionDetail.tsx:192:19",
+									"data-prohibitions": "[editContent]",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:193:21",
+										"data-prohibitions": "[editContent]",
+										className: "font-medium text-slate-800",
+										children: hEd?.name || "Edição Desconhecida"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+										"data-uid": "src/pages/InscriptionDetail.tsx:196:21",
+										"data-prohibitions": "[editContent]",
+										className: "text-xs text-slate-500",
+										children: ["Inscrito em ", new Date(h.createdAt).toLocaleDateString("pt-BR")]
+									})]
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(StatusBadge, {
+									"data-uid": "src/pages/InscriptionDetail.tsx:200:19",
+									"data-prohibitions": "[editContent]",
+									status: h.status
+								})]
+							}, h.id);
+						}), history.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+							"data-uid": "src/pages/InscriptionDetail.tsx:205:15",
+							"data-prohibitions": "[]",
+							className: "py-4 text-slate-500 text-sm text-center",
+							children: "Nenhuma outra participação registrada."
+						})]
+					})
+				})]
+			})
+		]
+	});
+}
+//#endregion
+//#region src/pages/PublicInscription.tsx
+var SEGMENTOS = [
+	{
+		value: "brecho",
+		label: "Brechó"
+	},
+	{
+		value: "artesanato",
+		label: "Artesanato"
+	},
+	{
+		value: "bem_estar",
+		label: "Bem-estar"
+	},
+	{
+		value: "upcycling",
+		label: "Upcycling"
+	},
+	{
+		value: "acessorios",
+		label: "Acessórios"
+	}
+];
+function PublicInscription() {
+	const [success, setSuccess] = (0, import_react.useState)(false);
+	const [loading, setLoading] = (0, import_react.useState)(false);
+	const editions = useEditionStore.get().items.filter((e) => !e.deletedAt && ["Inscrições Abertas", "Em Curadoria"].includes(e.status));
+	const onSubmit = async (e) => {
+		e.preventDefault();
+		setLoading(true);
+		await new Promise((r) => setTimeout(r, 600));
+		const d = Object.fromEntries(new FormData(e.currentTarget));
+		if (!d.editionId) {
+			setLoading(false);
+			return toast$1({
+				variant: "destructive",
+				description: "Selecione uma edição válida."
+			});
+		}
+		if (!d.lgpdConsent || !d.termsAccepted) {
+			setLoading(false);
+			return toast$1({
+				variant: "destructive",
+				description: "É necessário aceitar os termos."
+			});
+		}
+		const { get: getB, set: setB } = useBrandStore();
+		const { get: getC, set: setC } = useContactStore();
+		const { get: getI, set: setI } = useInscriptionStore();
+		let contactId = getC().items.find((c) => !c.deletedAt && (c.email === d.email || c.whatsapp === d.whatsapp))?.id;
+		if (!contactId) {
+			contactId = Date.now().toString() + "-c";
+			setC({ items: [...getC().items, {
+				id: contactId,
+				name: d.contactName,
+				email: d.email,
+				whatsapp: d.whatsapp,
+				origin: "Formulário Inscrição",
+				lgpd: true,
+				lgpdDate: (/* @__PURE__ */ new Date()).toISOString(),
+				deletedAt: null
+			}] });
+			addAuditLog("Criou", "Contato", `Contato ${d.contactName} criado via inscrição pública`);
+		}
+		let brandId = getB().items.find((b) => !b.deletedAt && b.cnpj && b.cnpj === d.cnpj)?.id;
+		if (!brandId) brandId = getB().items.find((b) => !b.deletedAt && b.name.toLowerCase() === d.name.toLowerCase() && b.instagram === d.instagram)?.id;
+		if (!brandId) {
+			brandId = Date.now().toString() + "-b";
+			setB({ items: [...getB().items, {
+				id: brandId,
+				name: d.name,
+				legalName: d.legalName,
+				cnpj: d.cnpj,
+				instagram: d.instagram,
+				website: d.website,
+				description: d.description,
+				mainSegment: d.mainSegment,
+				secondarySegment: d.secondarySegment,
+				operationTime: d.operationTime,
+				city: d.city,
+				state: d.state,
+				status: "Ativo",
+				deletedAt: null
+			}] });
+			addAuditLog("Criou", "Marca", `Marca ${d.name} criada via inscrição pública`);
+		}
+		if (getI().items.some((i) => !i.deletedAt && i.editionId === d.editionId && i.brandId === brandId)) {
+			setLoading(false);
+			addAuditLog("Bloqueio", "Inscrição", `Inscrição duplicada bloqueada para marca ID ${brandId}`);
+			return toast$1({
+				variant: "destructive",
+				description: "Já existe uma inscrição desta marca para esta edição."
+			});
+		}
+		setI({ items: [{
+			id: Date.now().toString() + "-i",
+			editionId: d.editionId,
+			brandId,
+			contactId,
+			status: "Inscrito",
+			roleInBrand: d.roleInBrand,
+			preferredChannel: d.preferredChannel,
+			hasParticipatedBefore: d.hasParticipatedBefore === "true",
+			previousEditionsText: d.previousEditionsText,
+			interestedInBooth: d.interestedInBooth === "true",
+			generalNotes: d.generalNotes,
+			lgpdConsent: true,
+			lgpdConsentDate: (/* @__PURE__ */ new Date()).toISOString(),
+			termsAccepted: true,
+			termsAcceptedDate: (/* @__PURE__ */ new Date()).toISOString(),
+			createdAt: (/* @__PURE__ */ new Date()).toISOString(),
+			deletedAt: null
+		}, ...getI().items] });
+		addAuditLog("Criou", "Inscrição", `Inscrição registrada para marca ID ${brandId}`);
+		setLoading(false);
+		setSuccess(true);
+	};
+	if (success) return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+		"data-uid": "src/pages/PublicInscription.tsx:152:7",
+		"data-prohibitions": "[]",
+		className: "min-h-screen flex items-center justify-center bg-slate-50 p-4",
+		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
+			"data-uid": "src/pages/PublicInscription.tsx:153:9",
+			"data-prohibitions": "[]",
+			className: "max-w-md w-full text-center py-12",
+			children: [
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CircleCheck, {
+					"data-uid": "src/pages/PublicInscription.tsx:154:11",
+					"data-prohibitions": "[editContent]",
+					className: "h-16 w-16 text-emerald-500 mx-auto mb-4"
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, {
+					"data-uid": "src/pages/PublicInscription.tsx:155:11",
+					"data-prohibitions": "[]",
+					className: "text-2xl mb-2",
+					children: "Inscrição Recebida!"
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardDescription, {
+					"data-uid": "src/pages/PublicInscription.tsx:156:11",
+					"data-prohibitions": "[]",
+					className: "text-base px-6",
+					children: "Recebemos sua inscrição com sucesso. Nosso time vai analisar as informações e continuar o processo da Feira Toblu."
+				})
+			]
+		})
+	});
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+		"data-uid": "src/pages/PublicInscription.tsx:166:5",
+		"data-prohibitions": "[editContent]",
+		className: "min-h-screen bg-slate-50 py-8 px-4 sm:px-6",
+		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			"data-uid": "src/pages/PublicInscription.tsx:167:7",
+			"data-prohibitions": "[editContent]",
+			className: "max-w-3xl mx-auto space-y-6",
+			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				"data-uid": "src/pages/PublicInscription.tsx:168:9",
+				"data-prohibitions": "[]",
+				className: "text-center mb-8",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						"data-uid": "src/pages/PublicInscription.tsx:169:11",
+						"data-prohibitions": "[]",
+						className: "inline-flex items-center justify-center h-16 w-16 rounded-full bg-primary text-primary-foreground mb-4",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Store, {
+							"data-uid": "src/pages/PublicInscription.tsx:170:13",
+							"data-prohibitions": "[editContent]",
+							className: "h-8 w-8"
+						})
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
+						"data-uid": "src/pages/PublicInscription.tsx:172:11",
+						"data-prohibitions": "[]",
+						className: "text-3xl font-bold text-slate-900",
+						children: "Inscrição de Expositores"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+						"data-uid": "src/pages/PublicInscription.tsx:173:11",
+						"data-prohibitions": "[]",
+						className: "text-slate-500 mt-2",
+						children: "Feira Itinerante Toblu"
+					})
+				]
+			}), editions.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Card, {
+				"data-uid": "src/pages/PublicInscription.tsx:177:11",
+				"data-prohibitions": "[]",
+				className: "p-8 text-center text-slate-500",
+				children: "Nenhuma edição aberta para inscrições no momento."
+			}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
+				"data-uid": "src/pages/PublicInscription.tsx:181:11",
+				"data-prohibitions": "[editContent]",
+				onSubmit,
+				className: "space-y-6",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
+						"data-uid": "src/pages/PublicInscription.tsx:182:13",
+						"data-prohibitions": "[editContent]",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, {
+							"data-uid": "src/pages/PublicInscription.tsx:183:15",
+							"data-prohibitions": "[]",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, {
+								"data-uid": "src/pages/PublicInscription.tsx:184:17",
+								"data-prohibitions": "[]",
+								children: "1. Selecione a Edição"
+							})
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardContent, {
+							"data-uid": "src/pages/PublicInscription.tsx:186:15",
+							"data-prohibitions": "[editContent]",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+								"data-uid": "src/pages/PublicInscription.tsx:187:17",
+								"data-prohibitions": "[editContent]",
+								name: "editionId",
+								required: true,
+								className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+									"data-uid": "src/pages/PublicInscription.tsx:192:19",
+									"data-prohibitions": "[]",
+									value: "",
+									children: "Selecione uma edição..."
+								}), editions.map((e) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("option", {
+									"data-uid": "src/pages/PublicInscription.tsx:194:21",
+									"data-prohibitions": "[editContent]",
+									value: e.id,
+									children: [
+										e.name,
+										" - ",
+										e.city,
+										"/",
+										e.state
+									]
+								}, e.id))]
+							})
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
+						"data-uid": "src/pages/PublicInscription.tsx:202:13",
+						"data-prohibitions": "[editContent]",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, {
+							"data-uid": "src/pages/PublicInscription.tsx:203:15",
+							"data-prohibitions": "[]",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, {
+								"data-uid": "src/pages/PublicInscription.tsx:204:17",
+								"data-prohibitions": "[]",
+								children: "2. Dados da Marca"
+							})
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
+							"data-uid": "src/pages/PublicInscription.tsx:206:15",
+							"data-prohibitions": "[editContent]",
+							className: "grid grid-cols-1 md:grid-cols-2 gap-4",
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:207:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:208:19",
+										"data-prohibitions": "[]",
+										children: "Nome Fantasia *"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+										"data-uid": "src/pages/PublicInscription.tsx:209:19",
+										"data-prohibitions": "[editContent]",
+										name: "name",
+										required: true
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:211:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:212:19",
+										"data-prohibitions": "[]",
+										children: "Instagram *"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+										"data-uid": "src/pages/PublicInscription.tsx:213:19",
+										"data-prohibitions": "[editContent]",
+										name: "instagram",
+										placeholder: "@suamarca",
+										required: true
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:215:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:216:19",
+										"data-prohibitions": "[]",
+										children: "Razão Social"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+										"data-uid": "src/pages/PublicInscription.tsx:217:19",
+										"data-prohibitions": "[editContent]",
+										name: "legalName"
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:219:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:220:19",
+										"data-prohibitions": "[]",
+										children: "CNPJ"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+										"data-uid": "src/pages/PublicInscription.tsx:221:19",
+										"data-prohibitions": "[editContent]",
+										name: "cnpj",
+										placeholder: "00.000.000/0000-00"
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:223:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2 md:col-span-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:224:19",
+										"data-prohibitions": "[]",
+										children: "Descrição da Marca *"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Textarea, {
+										"data-uid": "src/pages/PublicInscription.tsx:225:19",
+										"data-prohibitions": "[editContent]",
+										name: "description",
+										required: true,
+										rows: 3
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:227:17",
+									"data-prohibitions": "[editContent]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:228:19",
+										"data-prohibitions": "[]",
+										children: "Segmento Principal *"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+										"data-uid": "src/pages/PublicInscription.tsx:229:19",
+										"data-prohibitions": "[editContent]",
+										name: "mainSegment",
+										required: true,
+										className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+											"data-uid": "src/pages/PublicInscription.tsx:234:21",
+											"data-prohibitions": "[]",
+											value: "",
+											children: "Selecione..."
+										}), SEGMENTOS.map((s) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+											"data-uid": "src/pages/PublicInscription.tsx:236:23",
+											"data-prohibitions": "[editContent]",
+											value: s.value,
+											children: s.label
+										}, s.value))]
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:242:17",
+									"data-prohibitions": "[editContent]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:243:19",
+										"data-prohibitions": "[]",
+										children: "Segmento Secundário"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+										"data-uid": "src/pages/PublicInscription.tsx:244:19",
+										"data-prohibitions": "[editContent]",
+										name: "secondarySegment",
+										className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+											"data-uid": "src/pages/PublicInscription.tsx:248:21",
+											"data-prohibitions": "[]",
+											value: "",
+											children: "Nenhum"
+										}), SEGMENTOS.map((s) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+											"data-uid": "src/pages/PublicInscription.tsx:250:23",
+											"data-prohibitions": "[editContent]",
+											value: s.value,
+											children: s.label
+										}, s.value))]
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:256:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:257:19",
+										"data-prohibitions": "[]",
+										children: "Cidade *"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+										"data-uid": "src/pages/PublicInscription.tsx:258:19",
+										"data-prohibitions": "[editContent]",
+										name: "city",
+										required: true
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:260:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:261:19",
+										"data-prohibitions": "[]",
+										children: "Estado (UF) *"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+										"data-uid": "src/pages/PublicInscription.tsx:262:19",
+										"data-prohibitions": "[editContent]",
+										name: "state",
+										maxLength: 2,
+										required: true
+									})]
+								})
+							]
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
+						"data-uid": "src/pages/PublicInscription.tsx:267:13",
+						"data-prohibitions": "[]",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, {
+							"data-uid": "src/pages/PublicInscription.tsx:268:15",
+							"data-prohibitions": "[]",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, {
+								"data-uid": "src/pages/PublicInscription.tsx:269:17",
+								"data-prohibitions": "[]",
+								children: "3. Dados do Responsável"
+							})
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
+							"data-uid": "src/pages/PublicInscription.tsx:271:15",
+							"data-prohibitions": "[]",
+							className: "grid grid-cols-1 md:grid-cols-2 gap-4",
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:272:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:273:19",
+										"data-prohibitions": "[]",
+										children: "Nome Completo *"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+										"data-uid": "src/pages/PublicInscription.tsx:274:19",
+										"data-prohibitions": "[editContent]",
+										name: "contactName",
+										required: true
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:276:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:277:19",
+										"data-prohibitions": "[]",
+										children: "Cargo na Marca"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+										"data-uid": "src/pages/PublicInscription.tsx:278:19",
+										"data-prohibitions": "[editContent]",
+										name: "roleInBrand"
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:280:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:281:19",
+										"data-prohibitions": "[]",
+										children: "Email *"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+										"data-uid": "src/pages/PublicInscription.tsx:282:19",
+										"data-prohibitions": "[editContent]",
+										type: "email",
+										name: "email",
+										required: true
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:284:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:285:19",
+										"data-prohibitions": "[]",
+										children: "WhatsApp *"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+										"data-uid": "src/pages/PublicInscription.tsx:286:19",
+										"data-prohibitions": "[editContent]",
+										name: "whatsapp",
+										placeholder: "(00) 00000-0000",
+										required: true
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:288:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2 md:col-span-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:289:19",
+										"data-prohibitions": "[]",
+										children: "Canal de Contato Preferido"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+										"data-uid": "src/pages/PublicInscription.tsx:290:19",
+										"data-prohibitions": "[]",
+										name: "preferredChannel",
+										className: "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm",
+										children: [
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+												"data-uid": "src/pages/PublicInscription.tsx:294:21",
+												"data-prohibitions": "[]",
+												value: "whatsapp",
+												children: "WhatsApp"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+												"data-uid": "src/pages/PublicInscription.tsx:295:21",
+												"data-prohibitions": "[]",
+												value: "email",
+												children: "Email"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+												"data-uid": "src/pages/PublicInscription.tsx:296:21",
+												"data-prohibitions": "[]",
+												value: "telefone",
+												children: "Ligação Telefônica"
+											})
+										]
+									})]
+								})
+							]
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
+						"data-uid": "src/pages/PublicInscription.tsx:302:13",
+						"data-prohibitions": "[]",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, {
+							"data-uid": "src/pages/PublicInscription.tsx:303:15",
+							"data-prohibitions": "[]",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, {
+								"data-uid": "src/pages/PublicInscription.tsx:304:17",
+								"data-prohibitions": "[]",
+								children: "4. Participação"
+							})
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
+							"data-uid": "src/pages/PublicInscription.tsx:306:15",
+							"data-prohibitions": "[]",
+							className: "space-y-4",
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:307:17",
+									"data-prohibitions": "[]",
+									className: "space-y-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:308:19",
+										"data-prohibitions": "[]",
+										children: "Já participou da Feira Toblu? *"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										"data-uid": "src/pages/PublicInscription.tsx:309:19",
+										"data-prohibitions": "[]",
+										className: "flex gap-4",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
+											"data-uid": "src/pages/PublicInscription.tsx:310:21",
+											"data-prohibitions": "[]",
+											className: "flex items-center gap-2",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+												"data-uid": "src/pages/PublicInscription.tsx:311:23",
+												"data-prohibitions": "[editContent]",
+												type: "radio",
+												name: "hasParticipatedBefore",
+												value: "true",
+												required: true
+											}), " Sim"]
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
+											"data-uid": "src/pages/PublicInscription.tsx:313:21",
+											"data-prohibitions": "[]",
+											className: "flex items-center gap-2",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+												"data-uid": "src/pages/PublicInscription.tsx:314:23",
+												"data-prohibitions": "[editContent]",
+												type: "radio",
+												name: "hasParticipatedBefore",
+												value: "false",
+												required: true
+											}), " Não"]
+										})]
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:318:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:319:19",
+										"data-prohibitions": "[]",
+										children: "Se sim, quais edições?"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+										"data-uid": "src/pages/PublicInscription.tsx:320:19",
+										"data-prohibitions": "[editContent]",
+										name: "previousEditionsText"
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:322:17",
+									"data-prohibitions": "[]",
+									className: "space-y-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:323:19",
+										"data-prohibitions": "[]",
+										children: "Tem interesse na locação de estande/estrutura? *"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										"data-uid": "src/pages/PublicInscription.tsx:324:19",
+										"data-prohibitions": "[]",
+										className: "flex gap-4",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
+											"data-uid": "src/pages/PublicInscription.tsx:325:21",
+											"data-prohibitions": "[]",
+											className: "flex items-center gap-2",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+												"data-uid": "src/pages/PublicInscription.tsx:326:23",
+												"data-prohibitions": "[editContent]",
+												type: "radio",
+												name: "interestedInBooth",
+												value: "true",
+												required: true
+											}), " Sim"]
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
+											"data-uid": "src/pages/PublicInscription.tsx:328:21",
+											"data-prohibitions": "[]",
+											className: "flex items-center gap-2",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+												"data-uid": "src/pages/PublicInscription.tsx:329:23",
+												"data-prohibitions": "[editContent]",
+												type: "radio",
+												name: "interestedInBooth",
+												value: "false",
+												required: true
+											}), " Não"]
+										})]
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									"data-uid": "src/pages/PublicInscription.tsx:333:17",
+									"data-prohibitions": "[]",
+									className: "grid gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Label, {
+										"data-uid": "src/pages/PublicInscription.tsx:334:19",
+										"data-prohibitions": "[]",
+										children: "Observações Gerais"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Textarea, {
+										"data-uid": "src/pages/PublicInscription.tsx:335:19",
+										"data-prohibitions": "[editContent]",
+										name: "generalNotes",
+										rows: 2
+									})]
+								})
+							]
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Card, {
+						"data-uid": "src/pages/PublicInscription.tsx:340:13",
+						"data-prohibitions": "[editContent]",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
+							"data-uid": "src/pages/PublicInscription.tsx:341:15",
+							"data-prohibitions": "[editContent]",
+							className: "pt-6 space-y-4",
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
+									"data-uid": "src/pages/PublicInscription.tsx:342:17",
+									"data-prohibitions": "[]",
+									className: "flex items-start gap-3",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+										"data-uid": "src/pages/PublicInscription.tsx:343:19",
+										"data-prohibitions": "[editContent]",
+										type: "checkbox",
+										name: "lgpdConsent",
+										required: true,
+										className: "mt-1"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/PublicInscription.tsx:344:19",
+										"data-prohibitions": "[]",
+										className: "text-sm text-slate-600 leading-relaxed",
+										children: "* Aceito a coleta e processamento dos meus dados de acordo com a LGPD."
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
+									"data-uid": "src/pages/PublicInscription.tsx:348:17",
+									"data-prohibitions": "[]",
+									className: "flex items-start gap-3",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+										"data-uid": "src/pages/PublicInscription.tsx:349:19",
+										"data-prohibitions": "[editContent]",
+										type: "checkbox",
+										name: "termsAccepted",
+										required: true,
+										className: "mt-1"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										"data-uid": "src/pages/PublicInscription.tsx:350:19",
+										"data-prohibitions": "[]",
+										className: "text-sm text-slate-600 leading-relaxed",
+										children: "* Li e aceito os termos e condições de inscrição da Feira Toblu."
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+									"data-uid": "src/pages/PublicInscription.tsx:354:17",
+									"data-prohibitions": "[editContent]",
+									type: "submit",
+									className: "w-full h-12 text-lg mt-4",
+									disabled: loading,
+									children: [loading && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(LoaderCircle, {
+										"data-uid": "src/pages/PublicInscription.tsx:355:31",
+										"data-prohibitions": "[editContent]",
+										className: "mr-2 h-5 w-5 animate-spin"
+									}), " Finalizar Inscrição"]
+								})
+							]
+						})
+					})
+				]
+			})]
+		})
 	});
 }
 //#endregion
@@ -31478,108 +33217,129 @@ var NotFound = () => {
 //#endregion
 //#region src/App.tsx
 var App = () => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(BrowserRouter, {
-	"data-uid": "src/App.tsx:17:3",
+	"data-uid": "src/App.tsx:19:3",
 	"data-prohibitions": "[]",
 	future: {
 		v7_startTransition: true,
 		v7_relativeSplatPath: true
 	},
 	children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TooltipProvider, {
-		"data-uid": "src/App.tsx:18:5",
+		"data-uid": "src/App.tsx:20:5",
 		"data-prohibitions": "[]",
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Toaster$2, {
-				"data-uid": "src/App.tsx:19:7",
+				"data-uid": "src/App.tsx:21:7",
 				"data-prohibitions": "[editContent]"
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Toaster, {
-				"data-uid": "src/App.tsx:20:7",
+				"data-uid": "src/App.tsx:22:7",
 				"data-prohibitions": "[editContent]"
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Routes, {
-				"data-uid": "src/App.tsx:21:7",
+				"data-uid": "src/App.tsx:23:7",
 				"data-prohibitions": "[]",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Route, {
-					"data-uid": "src/App.tsx:22:9",
-					"data-prohibitions": "[]",
-					element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Layout, {
-						"data-uid": "src/App.tsx:22:25",
-						"data-prohibitions": "[editContent]"
-					}),
-					children: [
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
-							"data-uid": "src/App.tsx:23:11",
-							"data-prohibitions": "[editContent]",
-							path: "/",
-							element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Index, {
-								"data-uid": "src/App.tsx:23:36",
-								"data-prohibitions": "[editContent]"
-							})
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
-							"data-uid": "src/App.tsx:24:11",
-							"data-prohibitions": "[editContent]",
-							path: "/edicoes",
-							element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Editions, {
-								"data-uid": "src/App.tsx:24:43",
-								"data-prohibitions": "[editContent]"
-							})
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
-							"data-uid": "src/App.tsx:25:11",
-							"data-prohibitions": "[editContent]",
-							path: "/contatos",
-							element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Contacts, {
-								"data-uid": "src/App.tsx:25:44",
-								"data-prohibitions": "[editContent]"
-							})
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
-							"data-uid": "src/App.tsx:26:11",
-							"data-prohibitions": "[editContent]",
-							path: "/marcas",
-							element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Brands, {
-								"data-uid": "src/App.tsx:26:42",
-								"data-prohibitions": "[editContent]"
-							})
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
-							"data-uid": "src/App.tsx:27:11",
-							"data-prohibitions": "[editContent]",
-							path: "/marcas/:id",
-							element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(BrandDetail, {
-								"data-uid": "src/App.tsx:27:46",
-								"data-prohibitions": "[editContent]"
-							})
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
-							"data-uid": "src/App.tsx:28:11",
-							"data-prohibitions": "[editContent]",
-							path: "/inscricoes",
-							element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Inscriptions, {
-								"data-uid": "src/App.tsx:28:46",
-								"data-prohibitions": "[editContent]"
-							})
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
-							"data-uid": "src/App.tsx:29:11",
-							"data-prohibitions": "[editContent]",
-							path: "/usuarios",
-							element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Users, {
-								"data-uid": "src/App.tsx:29:44",
-								"data-prohibitions": "[editContent]"
-							})
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
+						"data-uid": "src/App.tsx:24:9",
+						"data-prohibitions": "[editContent]",
+						path: "/inscricao",
+						element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(PublicInscription, {
+							"data-uid": "src/App.tsx:24:43",
+							"data-prohibitions": "[editContent]"
 						})
-					]
-				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
-					"data-uid": "src/App.tsx:31:9",
-					"data-prohibitions": "[editContent]",
-					path: "*",
-					element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(NotFound, {
-						"data-uid": "src/App.tsx:31:34",
-						"data-prohibitions": "[editContent]"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Route, {
+						"data-uid": "src/App.tsx:25:9",
+						"data-prohibitions": "[]",
+						element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Layout, {
+							"data-uid": "src/App.tsx:25:25",
+							"data-prohibitions": "[editContent]"
+						}),
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
+								"data-uid": "src/App.tsx:26:11",
+								"data-prohibitions": "[editContent]",
+								path: "/",
+								element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Index, {
+									"data-uid": "src/App.tsx:26:36",
+									"data-prohibitions": "[editContent]"
+								})
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
+								"data-uid": "src/App.tsx:27:11",
+								"data-prohibitions": "[editContent]",
+								path: "/edicoes",
+								element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Editions, {
+									"data-uid": "src/App.tsx:27:43",
+									"data-prohibitions": "[editContent]"
+								})
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
+								"data-uid": "src/App.tsx:28:11",
+								"data-prohibitions": "[editContent]",
+								path: "/contatos",
+								element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Contacts, {
+									"data-uid": "src/App.tsx:28:44",
+									"data-prohibitions": "[editContent]"
+								})
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
+								"data-uid": "src/App.tsx:29:11",
+								"data-prohibitions": "[editContent]",
+								path: "/marcas",
+								element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Brands, {
+									"data-uid": "src/App.tsx:29:42",
+									"data-prohibitions": "[editContent]"
+								})
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
+								"data-uid": "src/App.tsx:30:11",
+								"data-prohibitions": "[editContent]",
+								path: "/marcas/:id",
+								element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(BrandDetail, {
+									"data-uid": "src/App.tsx:30:46",
+									"data-prohibitions": "[editContent]"
+								})
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
+								"data-uid": "src/App.tsx:31:11",
+								"data-prohibitions": "[editContent]",
+								path: "/inscricoes",
+								element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Inscriptions, {
+									"data-uid": "src/App.tsx:31:46",
+									"data-prohibitions": "[editContent]"
+								})
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
+								"data-uid": "src/App.tsx:32:11",
+								"data-prohibitions": "[editContent]",
+								path: "/inscricoes/:id",
+								element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(InscriptionDetail, {
+									"data-uid": "src/App.tsx:32:50",
+									"data-prohibitions": "[editContent]"
+								})
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
+								"data-uid": "src/App.tsx:33:11",
+								"data-prohibitions": "[editContent]",
+								path: "/usuarios",
+								element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Users, {
+									"data-uid": "src/App.tsx:33:44",
+									"data-prohibitions": "[editContent]"
+								})
+							})
+						]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Route, {
+						"data-uid": "src/App.tsx:35:9",
+						"data-prohibitions": "[editContent]",
+						path: "*",
+						element: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(NotFound, {
+							"data-uid": "src/App.tsx:35:34",
+							"data-prohibitions": "[editContent]"
+						})
 					})
-				})]
+				]
 			})
 		]
 	})
@@ -31592,4 +33352,4 @@ var App = () => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(BrowserRouter, {
 }));
 //#endregion
 
-//# sourceMappingURL=index-dt0SEtnr.js.map
+//# sourceMappingURL=index-8k4QbWP5.js.map

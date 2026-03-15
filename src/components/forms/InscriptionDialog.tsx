@@ -45,10 +45,20 @@ export function InscriptionDialog({
 
     if (inscription) {
       set({ items: items.map((i) => (i.id === inscription.id ? { ...i, ...d } : i)) })
-      addAuditLog('Editou', 'Inscrição', `Inscrição da marca atualizada`)
+      addAuditLog('Editou', 'Inscrição', `Inscrição da marca atualizada via painel`)
     } else {
-      set({ items: [{ ...d, id: Date.now().toString(), deletedAt: null }, ...items] })
-      addAuditLog('Criou', 'Inscrição', `Nova inscrição registrada`)
+      set({
+        items: [
+          {
+            ...d,
+            id: Date.now().toString(),
+            createdAt: new Date().toISOString(),
+            deletedAt: null,
+          },
+          ...items,
+        ],
+      })
+      addAuditLog('Criou', 'Inscrição', `Nova inscrição registrada manualmente`)
     }
     toast({ description: 'Salvo com sucesso' })
     setOpen(false)
@@ -59,7 +69,7 @@ export function InscriptionDialog({
       <DialogTrigger asChild>{children}</DialogTrigger>
       <DialogContent>
         <DialogHeader>
-          <DialogTitle>{inscription ? 'Editar Inscrição' : 'Nova Inscrição'}</DialogTitle>
+          <DialogTitle>{inscription ? 'Editar Inscrição' : 'Inscrição Manual'}</DialogTitle>
         </DialogHeader>
         <form onSubmit={onSubmit} className="grid gap-4 mt-2">
           <div className="grid gap-2">
@@ -95,22 +105,19 @@ export function InscriptionDialog({
               </option>
               {brands.map((b) => (
                 <option key={b.id} value={b.id}>
-                  {b.name} ({b.cnpj})
+                  {b.name} ({b.cnpj || b.instagram})
                 </option>
               ))}
             </select>
           </div>
           <div className="grid gap-2">
-            <Label>Categoria *</Label>
+            <Label>Categoria do Estande</Label>
             <select
               name="category"
-              required
               defaultValue={inscription?.category || ''}
               className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm focus-visible:ring-2 focus-visible:ring-ring"
             >
-              <option value="" disabled>
-                Selecione...
-              </option>
+              <option value="">Não Definida</option>
               <option value="Vestuário">Vestuário</option>
               <option value="Acessórios">Acessórios</option>
               <option value="Gastronomia">Gastronomia</option>
@@ -119,16 +126,13 @@ export function InscriptionDialog({
             </select>
           </div>
           <div className="grid gap-2">
-            <Label>Tamanho do Estande *</Label>
+            <Label>Tamanho do Estande</Label>
             <select
               name="size"
-              required
               defaultValue={inscription?.size || ''}
               className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm focus-visible:ring-2 focus-visible:ring-ring"
             >
-              <option value="" disabled>
-                Selecione...
-              </option>
+              <option value="">Não Definido</option>
               <option value="1x1m">1x1m</option>
               <option value="2x2m">2x2m</option>
               <option value="3x3m">3x3m</option>
