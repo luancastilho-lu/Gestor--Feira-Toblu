@@ -659,6 +659,10 @@ section[aria-label='Notifications alt+T'] {
   left: 0.5rem;
 }
 
+.left-3{
+  left: 0.75rem;
+}
+
 .left-\[50\%\]{
   left: 50%;
 }
@@ -1954,6 +1958,10 @@ section[aria-label='Notifications alt+T'] {
 
 .pl-8{
   padding-left: 2rem;
+}
+
+.pl-9{
+  padding-left: 2.25rem;
 }
 
 .pr-1{
@@ -3532,6 +3540,14 @@ section[aria-label='Notifications alt+T'] {
 
   .sm\:flex{
     display: flex;
+  }
+
+  .sm\:w-64{
+    width: 16rem;
+  }
+
+  .sm\:w-auto{
+    width: auto;
   }
 
   .sm\:max-w-sm{

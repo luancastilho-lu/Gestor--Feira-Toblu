@@ -1,3 +1,4 @@
+import { useState, useMemo } from 'react'
 import useContactStore from '@/stores/useContactStore'
 import {
   Table,
@@ -8,8 +9,9 @@ import {
   TableCell,
 } from '@/components/ui/table'
 import { Button } from '@/components/ui/button'
+import { Input } from '@/components/ui/input'
 import { ContactDialog } from '@/components/forms/ContactDialog'
-import { Edit, Trash2, Plus, Mail, Phone } from 'lucide-react'
+import { Edit, Trash2, Plus, Mail, Phone, Search } from 'lucide-react'
 import { toast } from '@/hooks/use-toast'
 import { addAuditLog } from '@/stores/useAppStore'
 
@@ -18,7 +20,26 @@ export default function Contacts() {
     state: { items },
     set,
   } = useContactStore()
+  const [searchTerm, setSearchTerm] = useState('')
+
   const activeItems = items.filter((i) => !i.deletedAt).reverse()
+
+  const filteredItems = useMemo(() => {
+    if (!searchTerm) return activeItems
+    const term = searchTerm.toLowerCase()
+    const cleanTerm = term.replace(/\D/g, '')
+
+    return activeItems.filter((c) => {
+      const matchName = c.name.toLowerCase().includes(term)
+      const matchEmail = (c.email || '').toLowerCase().includes(term)
+      const matchOrigin = (c.origin || '').toLowerCase().includes(term)
+      const matchPhone = cleanTerm
+        ? (c.whatsapp || '').replace(/\D/g, '').includes(cleanTerm)
+        : false
+
+      return matchName || matchEmail || matchOrigin || matchPhone
+    })
+  }, [activeItems, searchTerm])
 
   const del = (id: string, name: string) => {
     if (confirm(`Remover contato "${name}"?`)) {
@@ -39,11 +60,23 @@ export default function Contacts() {
             Pessoas vinculadas a marcas, visitantes e parceiros.
           </p>
         </div>
-        <ContactDialog>
-          <Button className="gap-2">
-            <Plus className="h-4 w-4" /> Novo Contato
-          </Button>
-        </ContactDialog>
+        <div className="flex w-full sm:w-auto flex-col sm:flex-row items-center gap-3">
+          <div className="relative w-full sm:w-64">
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500" />
+            <Input
+              type="search"
+              placeholder="Buscar contatos..."
+              className="w-full pl-9 bg-white"
+              value={searchTerm}
+              onChange={(e) => setSearchTerm(e.target.value)}
+            />
+          </div>
+          <ContactDialog>
+            <Button className="w-full sm:w-auto gap-2 shrink-0">
+              <Plus className="h-4 w-4" /> Novo Contato
+            </Button>
+          </ContactDialog>
+        </div>
       </div>
       <div className="border rounded-lg bg-white shadow-sm overflow-hidden">
         <Table>
@@ -57,7 +90,7 @@ export default function Contacts() {
             </TableRow>
           </TableHeader>
           <TableBody>
-            {activeItems.map((c) => (
+            {filteredItems.map((c) => (
               <TableRow key={c.id}>
                 <TableCell className="font-medium text-slate-800">{c.name}</TableCell>
                 <TableCell>
@@ -109,7 +142,7 @@ export default function Contacts() {
                 </TableCell>
               </TableRow>
             ))}
-            {activeItems.length === 0 && (
+            {filteredItems.length === 0 && (
               <TableRow>
                 <TableCell colSpan={5} className="text-center py-8 text-slate-500">
                   Nenhum contato encontrado.

@@ -19223,6 +19223,15 @@ var Plus = createLucideIcon("plus", [["path", {
 	d: "M12 5v14",
 	key: "s699le"
 }]]);
+var Search = createLucideIcon("search", [["path", {
+	d: "m21 21-4.34-4.34",
+	key: "14j7rj"
+}], ["circle", {
+	cx: "11",
+	cy: "11",
+	r: "8",
+	key: "4ej97u"
+}]]);
 var ShieldAlert = createLucideIcon("shield-alert", [
 	["path", {
 		d: "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",
@@ -29341,7 +29350,20 @@ function ContactDialog({ children, contact }) {
 //#region src/pages/Contacts.tsx
 function Contacts() {
 	const { state: { items }, set } = useContactStore();
+	const [searchTerm, setSearchTerm] = (0, import_react.useState)("");
 	const activeItems = items.filter((i) => !i.deletedAt).reverse();
+	const filteredItems = (0, import_react.useMemo)(() => {
+		if (!searchTerm) return activeItems;
+		const term = searchTerm.toLowerCase();
+		const cleanTerm = term.replace(/\D/g, "");
+		return activeItems.filter((c) => {
+			const matchName = c.name.toLowerCase().includes(term);
+			const matchEmail = (c.email || "").toLowerCase().includes(term);
+			const matchOrigin = (c.origin || "").toLowerCase().includes(term);
+			const matchPhone = cleanTerm ? (c.whatsapp || "").replace(/\D/g, "").includes(cleanTerm) : false;
+			return matchName || matchEmail || matchOrigin || matchPhone;
+		});
+	}, [activeItems, searchTerm]);
 	const del = (id, name) => {
 		if (confirm(`Remover contato "${name}"?`)) {
 			set({ items: items.map((i) => i.id === id ? {
@@ -29353,78 +29375,100 @@ function Contacts() {
 		}
 	};
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		"data-uid": "src/pages/Contacts.tsx:34:5",
+		"data-uid": "src/pages/Contacts.tsx:55:5",
 		"data-prohibitions": "[editContent]",
 		className: "space-y-6 animate-fade-in-up",
 		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			"data-uid": "src/pages/Contacts.tsx:35:7",
+			"data-uid": "src/pages/Contacts.tsx:56:7",
 			"data-prohibitions": "[]",
 			className: "flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				"data-uid": "src/pages/Contacts.tsx:36:9",
+				"data-uid": "src/pages/Contacts.tsx:57:9",
 				"data-prohibitions": "[]",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
-					"data-uid": "src/pages/Contacts.tsx:37:11",
+					"data-uid": "src/pages/Contacts.tsx:58:11",
 					"data-prohibitions": "[]",
 					className: "text-2xl font-bold text-slate-800",
 					children: "Diretório de Contatos"
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-					"data-uid": "src/pages/Contacts.tsx:38:11",
+					"data-uid": "src/pages/Contacts.tsx:59:11",
 					"data-prohibitions": "[]",
 					className: "text-sm text-slate-500",
 					children: "Pessoas vinculadas a marcas, visitantes e parceiros."
 				})]
-			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ContactDialog, {
-				"data-uid": "src/pages/Contacts.tsx:42:9",
+			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				"data-uid": "src/pages/Contacts.tsx:63:9",
 				"data-prohibitions": "[]",
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
-					"data-uid": "src/pages/Contacts.tsx:43:11",
+				className: "flex w-full sm:w-auto flex-col sm:flex-row items-center gap-3",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					"data-uid": "src/pages/Contacts.tsx:64:11",
 					"data-prohibitions": "[]",
-					className: "gap-2",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Plus, {
-						"data-uid": "src/pages/Contacts.tsx:44:13",
+					className: "relative w-full sm:w-64",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Search, {
+						"data-uid": "src/pages/Contacts.tsx:65:13",
 						"data-prohibitions": "[editContent]",
-						className: "h-4 w-4"
-					}), " Novo Contato"]
-				})
+						className: "absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500"
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+						"data-uid": "src/pages/Contacts.tsx:66:13",
+						"data-prohibitions": "[editContent]",
+						type: "search",
+						placeholder: "Buscar contatos...",
+						className: "w-full pl-9 bg-white",
+						value: searchTerm,
+						onChange: (e) => setSearchTerm(e.target.value)
+					})]
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ContactDialog, {
+					"data-uid": "src/pages/Contacts.tsx:74:11",
+					"data-prohibitions": "[]",
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+						"data-uid": "src/pages/Contacts.tsx:75:13",
+						"data-prohibitions": "[]",
+						className: "w-full sm:w-auto gap-2 shrink-0",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Plus, {
+							"data-uid": "src/pages/Contacts.tsx:76:15",
+							"data-prohibitions": "[editContent]",
+							className: "h-4 w-4"
+						}), " Novo Contato"]
+					})
+				})]
 			})]
 		}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-			"data-uid": "src/pages/Contacts.tsx:48:7",
+			"data-uid": "src/pages/Contacts.tsx:81:7",
 			"data-prohibitions": "[editContent]",
 			className: "border rounded-lg bg-white shadow-sm overflow-hidden",
 			children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Table, {
-				"data-uid": "src/pages/Contacts.tsx:49:9",
+				"data-uid": "src/pages/Contacts.tsx:82:9",
 				"data-prohibitions": "[editContent]",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHeader, {
-					"data-uid": "src/pages/Contacts.tsx:50:11",
+					"data-uid": "src/pages/Contacts.tsx:83:11",
 					"data-prohibitions": "[]",
 					className: "bg-slate-50",
 					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TableRow, {
-						"data-uid": "src/pages/Contacts.tsx:51:13",
+						"data-uid": "src/pages/Contacts.tsx:84:13",
 						"data-prohibitions": "[]",
 						children: [
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
-								"data-uid": "src/pages/Contacts.tsx:52:15",
+								"data-uid": "src/pages/Contacts.tsx:85:15",
 								"data-prohibitions": "[]",
 								children: "Nome"
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
-								"data-uid": "src/pages/Contacts.tsx:53:15",
+								"data-uid": "src/pages/Contacts.tsx:86:15",
 								"data-prohibitions": "[]",
 								children: "Comunicação"
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
-								"data-uid": "src/pages/Contacts.tsx:54:15",
+								"data-uid": "src/pages/Contacts.tsx:87:15",
 								"data-prohibitions": "[]",
 								children: "Origem"
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
-								"data-uid": "src/pages/Contacts.tsx:55:15",
+								"data-uid": "src/pages/Contacts.tsx:88:15",
 								"data-prohibitions": "[]",
 								children: "LGPD"
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableHead, {
-								"data-uid": "src/pages/Contacts.tsx:56:15",
+								"data-uid": "src/pages/Contacts.tsx:89:15",
 								"data-prohibitions": "[]",
 								className: "w-[100px] text-right",
 								children: "Ações"
@@ -29432,32 +29476,32 @@ function Contacts() {
 						]
 					})
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TableBody, {
-					"data-uid": "src/pages/Contacts.tsx:59:11",
+					"data-uid": "src/pages/Contacts.tsx:92:11",
 					"data-prohibitions": "[editContent]",
-					children: [activeItems.map((c) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TableRow, {
-						"data-uid": "src/pages/Contacts.tsx:61:15",
+					children: [filteredItems.map((c) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TableRow, {
+						"data-uid": "src/pages/Contacts.tsx:94:15",
 						"data-prohibitions": "[editContent]",
 						children: [
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-								"data-uid": "src/pages/Contacts.tsx:62:17",
+								"data-uid": "src/pages/Contacts.tsx:95:17",
 								"data-prohibitions": "[editContent]",
 								className: "font-medium text-slate-800",
 								children: c.name
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-								"data-uid": "src/pages/Contacts.tsx:63:17",
+								"data-uid": "src/pages/Contacts.tsx:96:17",
 								"data-prohibitions": "[editContent]",
 								children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									"data-uid": "src/pages/Contacts.tsx:64:19",
+									"data-uid": "src/pages/Contacts.tsx:97:19",
 									"data-prohibitions": "[editContent]",
 									className: "space-y-1 text-sm text-slate-600",
 									children: [c.email && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										"data-uid": "src/pages/Contacts.tsx:66:23",
+										"data-uid": "src/pages/Contacts.tsx:99:23",
 										"data-prohibitions": "[editContent]",
 										className: "flex items-center gap-1.5",
 										children: [
 											/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mail, {
-												"data-uid": "src/pages/Contacts.tsx:67:25",
+												"data-uid": "src/pages/Contacts.tsx:100:25",
 												"data-prohibitions": "[editContent]",
 												className: "h-3 w-3"
 											}),
@@ -29465,12 +29509,12 @@ function Contacts() {
 											c.email
 										]
 									}), c.whatsapp && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										"data-uid": "src/pages/Contacts.tsx:71:23",
+										"data-uid": "src/pages/Contacts.tsx:104:23",
 										"data-prohibitions": "[editContent]",
 										className: "flex items-center gap-1.5",
 										children: [
 											/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Phone, {
-												"data-uid": "src/pages/Contacts.tsx:72:25",
+												"data-uid": "src/pages/Contacts.tsx:105:25",
 												"data-prohibitions": "[editContent]",
 												className: "h-3 w-3"
 											}),
@@ -29481,63 +29525,63 @@ function Contacts() {
 								})
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-								"data-uid": "src/pages/Contacts.tsx:77:17",
+								"data-uid": "src/pages/Contacts.tsx:110:17",
 								"data-prohibitions": "[editContent]",
 								children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-									"data-uid": "src/pages/Contacts.tsx:78:19",
+									"data-uid": "src/pages/Contacts.tsx:111:19",
 									"data-prohibitions": "[editContent]",
 									className: "inline-flex items-center rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-800",
 									children: c.origin
 								})
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-								"data-uid": "src/pages/Contacts.tsx:82:17",
+								"data-uid": "src/pages/Contacts.tsx:115:17",
 								"data-prohibitions": "[editContent]",
 								children: c.lgpd ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-									"data-uid": "src/pages/Contacts.tsx:84:21",
+									"data-uid": "src/pages/Contacts.tsx:117:21",
 									"data-prohibitions": "[]",
 									className: "text-xs text-emerald-600 font-medium bg-emerald-50 px-2 py-1 rounded",
 									children: "Consentido"
 								}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-									"data-uid": "src/pages/Contacts.tsx:88:21",
+									"data-uid": "src/pages/Contacts.tsx:121:21",
 									"data-prohibitions": "[]",
 									className: "text-xs text-red-600 font-medium bg-red-50 px-2 py-1 rounded",
 									children: "Pendente"
 								})
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-								"data-uid": "src/pages/Contacts.tsx:93:17",
+								"data-uid": "src/pages/Contacts.tsx:126:17",
 								"data-prohibitions": "[]",
 								className: "text-right",
 								children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									"data-uid": "src/pages/Contacts.tsx:94:19",
+									"data-uid": "src/pages/Contacts.tsx:127:19",
 									"data-prohibitions": "[]",
 									className: "flex items-center justify-end gap-1",
 									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ContactDialog, {
-										"data-uid": "src/pages/Contacts.tsx:95:21",
+										"data-uid": "src/pages/Contacts.tsx:128:21",
 										"data-prohibitions": "[]",
 										contact: c,
 										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-											"data-uid": "src/pages/Contacts.tsx:96:23",
+											"data-uid": "src/pages/Contacts.tsx:129:23",
 											"data-prohibitions": "[]",
 											variant: "ghost",
 											size: "icon",
 											className: "h-8 w-8 text-slate-500",
 											children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(SquarePen, {
-												"data-uid": "src/pages/Contacts.tsx:97:25",
+												"data-uid": "src/pages/Contacts.tsx:130:25",
 												"data-prohibitions": "[editContent]",
 												className: "h-4 w-4"
 											})
 										})
 									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-										"data-uid": "src/pages/Contacts.tsx:100:21",
+										"data-uid": "src/pages/Contacts.tsx:133:21",
 										"data-prohibitions": "[]",
 										variant: "ghost",
 										size: "icon",
 										className: "h-8 w-8 text-slate-500 hover:text-red-600",
 										onClick: () => del(c.id, c.name),
 										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Trash2, {
-											"data-uid": "src/pages/Contacts.tsx:106:23",
+											"data-uid": "src/pages/Contacts.tsx:139:23",
 											"data-prohibitions": "[editContent]",
 											className: "h-4 w-4"
 										})
@@ -29545,11 +29589,11 @@ function Contacts() {
 								})
 							})
 						]
-					}, c.id)), activeItems.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableRow, {
-						"data-uid": "src/pages/Contacts.tsx:113:15",
+					}, c.id)), filteredItems.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableRow, {
+						"data-uid": "src/pages/Contacts.tsx:146:15",
 						"data-prohibitions": "[]",
 						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TableCell, {
-							"data-uid": "src/pages/Contacts.tsx:114:17",
+							"data-uid": "src/pages/Contacts.tsx:147:17",
 							"data-prohibitions": "[]",
 							colSpan: 5,
 							className: "text-center py-8 text-slate-500",
@@ -31548,4 +31592,4 @@ var App = () => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(BrowserRouter, {
 }));
 //#endregion
 
-//# sourceMappingURL=index-CuIfhRIu.js.map
+//# sourceMappingURL=index-dt0SEtnr.js.map
