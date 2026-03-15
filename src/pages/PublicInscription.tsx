@@ -42,9 +42,12 @@ export default function PublicInscription() {
       return toast({ variant: 'destructive', description: 'É necessário aceitar os termos.' })
     }
 
-    const { get: getB, set: setB } = useBrandStore()
-    const { get: getC, set: setC } = useContactStore()
-    const { get: getI, set: setI } = useInscriptionStore()
+    const getB = useBrandStore.get
+    const setB = useBrandStore.set
+    const getC = useContactStore.get
+    const setC = useContactStore.set
+    const getI = useInscriptionStore.get
+    const setI = useInscriptionStore.set
 
     // Deduplicate Contact
     let contactId = getC().items.find(
