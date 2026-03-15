@@ -17,7 +17,7 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { StatusBadge } from '@/components/StatusBadge'
 import { InscriptionDialog } from '@/components/forms/InscriptionDialog'
-import { Edit, Trash2, Plus, Info, Eye } from 'lucide-react'
+import { Edit, Trash2, Plus, Eye, ClipboardCheck } from 'lucide-react'
 import { toast } from '@/hooks/use-toast'
 
 export default function Inscriptions() {
@@ -92,13 +92,20 @@ export default function Inscriptions() {
           <h1 className="text-2xl font-bold text-slate-800">Painel de Inscrições</h1>
           <p className="text-sm text-slate-500">Gestão de formulários recebidos.</p>
         </div>
-        <InscriptionDialog
-          prefilledEditionId={selectedEditionId === 'all' ? undefined : selectedEditionId}
-        >
-          <Button className="gap-2">
-            <Plus className="h-4 w-4" /> Inscrição Manual
+        <div className="flex items-center gap-2">
+          <Button variant="outline" className="gap-2" asChild>
+            <Link to="/curadoria">
+              <ClipboardCheck className="h-4 w-4" /> Curadoria
+            </Link>
           </Button>
-        </InscriptionDialog>
+          <InscriptionDialog
+            prefilledEditionId={selectedEditionId === 'all' ? undefined : selectedEditionId}
+          >
+            <Button className="gap-2">
+              <Plus className="h-4 w-4" /> Inscrição Manual
+            </Button>
+          </InscriptionDialog>
+        </div>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3">
@@ -131,7 +138,10 @@ export default function Inscriptions() {
           <option value="all">Todos Status</option>
           <option value="Inscrito">Inscrito</option>
           <option value="Em Análise">Em Análise</option>
+          <option value="Aprovado Curadoria">Aprovado Curadoria</option>
           <option value="Aprovado">Aprovado</option>
+          <option value="Lista de Espera">Lista de Espera</option>
+          <option value="Reprovado Curadoria">Reprovado Curadoria</option>
           <option value="Reprovado">Reprovado</option>
         </select>
         <Input

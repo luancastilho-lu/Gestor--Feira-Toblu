@@ -5,7 +5,8 @@ import useAppStore from '@/stores/useAppStore'
 import { Card, CardHeader, CardTitle, CardContent, CardDescription } from '@/components/ui/card'
 import { Progress } from '@/components/ui/progress'
 import { StatusBadge } from '@/components/StatusBadge'
-import { MapPin } from 'lucide-react'
+import { MapPin, ArrowRight } from 'lucide-react'
+import { Link } from 'react-router-dom'
 
 export default function Index() {
   const {
@@ -27,7 +28,28 @@ export default function Index() {
 
   return (
     <div className="space-y-8 animate-fade-in-up">
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <Card className="border-t-4 border-t-purple-500 shadow-sm hover:shadow-md transition">
+          <Link to="/curadoria" className="block h-full">
+            <CardHeader className="pb-2">
+              <CardTitle className="text-sm font-medium text-slate-500 uppercase tracking-wider">
+                Fila de Curadoria
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="text-4xl font-bold text-slate-800">
+                {
+                  inscriptions.filter(
+                    (i) => !i.deletedAt && ['Inscrito', 'Em Análise'].includes(i.status),
+                  ).length
+                }
+              </div>
+              <p className="text-xs text-purple-600 mt-2 font-medium flex items-center gap-1">
+                Analisar Inscrições <ArrowRight className="h-3 w-3" />
+              </p>
+            </CardContent>
+          </Link>
+        </Card>
         <Card className="border-t-4 border-t-blue-500 shadow-sm">
           <CardHeader className="pb-2">
             <CardTitle className="text-sm font-medium text-slate-500 uppercase tracking-wider">
@@ -36,7 +58,7 @@ export default function Index() {
           </CardHeader>
           <CardContent>
             <div className="text-4xl font-bold text-slate-800">
-              {inscriptions.filter((i) => !i.deletedAt && i.status !== 'Reprovado').length}
+              {inscriptions.filter((i) => !i.deletedAt && !i.status.includes('Reprovado')).length}
             </div>
           </CardContent>
         </Card>

@@ -148,8 +148,11 @@ export function InscriptionDialog({
             >
               <option value="Inscrito">Inscrito</option>
               <option value="Em Análise">Em Análise</option>
+              <option value="Aprovado Curadoria">Aprovado Curadoria</option>
               <option value="Aprovado">Aprovado</option>
               <option value="Em Negociação">Em Negociação</option>
+              <option value="Lista de Espera">Lista de Espera</option>
+              <option value="Reprovado Curadoria">Reprovado Curadoria</option>
               <option value="Reprovado">Reprovado</option>
             </select>
           </div>

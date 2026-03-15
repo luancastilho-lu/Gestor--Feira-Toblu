@@ -18,6 +18,10 @@ export type Inscription = {
   lgpdConsentDate?: string
   termsAccepted?: boolean
   termsAcceptedDate?: string
+  notaCuradoria?: number
+  parecerCuradoria?: string
+  motivoReprovacao?: string
+  dataAnalise?: string
   createdAt: string
   deletedAt: string | null
 }
@@ -29,7 +33,7 @@ const useInscriptionStore = createStore<{ items: Inscription[] }>({
       editionId: '1',
       brandId: '1',
       contactId: '1',
-      status: 'Aprovado',
+      status: 'Aprovado Curadoria',
       category: 'Vestuário',
       size: '2x2m',
       roleInBrand: 'Fundadora',
@@ -40,6 +44,9 @@ const useInscriptionStore = createStore<{ items: Inscription[] }>({
       lgpdConsentDate: '2024-01-01T10:00:00Z',
       termsAccepted: true,
       termsAcceptedDate: '2024-01-01T10:00:00Z',
+      notaCuradoria: 5,
+      parecerCuradoria: 'Excelente projeto, super alinhado ao conceito.',
+      dataAnalise: '2024-01-05T14:30:00Z',
       createdAt: '2024-01-01T10:00:00Z',
       deletedAt: null,
     },
